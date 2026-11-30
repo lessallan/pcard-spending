@@ -168,6 +168,7 @@ for(const account of accounts){const row=el('details','finance-transfer-account'
 function applyMovementNotes(){
 if(mode!=='departments')return;
 const examples=[{old:'001-4140',next:'440-3460',title:'Moved to Environmental Services',incoming:'Moved from the General Fund',note:'Street Sweeping moves from the General Fund to Environmental Services in the 2027 budget. Spending continues under the receiving account; the original account’s decline is not a service-wide saving.',page:112,explanationPage:89},
+{old:'001-1615',next:'102-1615',title:'Moved to the Building Services fund',incoming:'Moved from the General Fund',note:'Building Services moved from the General Fund to a dedicated special revenue fund in FY2027. Its former account reaching zero reflects the fund move, not the end of building services.',page:48,explanationPage:58},
 {old:'001-4120',next:'001-4110',title:'Merged into Street Maintenance',incoming:'Includes Street Drainage',note:'The city merged Street Drainage into Street Maintenance during FY2026. The 2027 budget uses the combined cost center. The original Drainage account’s decline does not mean the service ended.',page:24,explanationPage:25}];
 for(const ex of examples)for(const id of [ex.old,ex.next]){
  const card=grid.querySelector(`[data-comparison-id="${id}"]`);if(!card)continue;card.id='movement-'+id;card.classList.add('movement-card');
@@ -219,6 +220,31 @@ if(oldSweeping&&newSweeping){
   const prior=card.querySelector('.finance-prior-comparison');if(prior)prior.textContent=text;card.querySelector('.finance-comparisons')?.setAttribute('hidden','');
  }
 }
+
+const oldBuilding=grid.querySelector('[data-comparison-id="001-1615"]'),newBuilding=grid.querySelector('[data-comparison-id="102-1615"]');
+if(oldBuilding&&newBuilding){
+ const group=el('section','street-group');group.id='building-services-combined';group.setAttribute('aria-label','Building Services, combined accounting history');
+ const header=el('div','street-group-header');
+ header.append(el('h4','','Building Services — combined history'),el('p','','Building Services moved from the General Fund to a dedicated Building Services fund in FY2027. These two accounts follow the same service. Its former account reaching $0 does not mean building services stopped.'));
+ const source=el('a','','City explanation of the fund move');source.href='https://www.panamacity.gov/Archive/ViewFile/Item/1582#page=58';header.append(source);
+ const table=el('table');table.append(el('caption','','Building Services across both funds'));const body=el('tbody');
+ for(const year of [2024,2025,2026,2027]){
+  const points=['001-1615','102-1615'].map(id=>d.departments.find(a=>a.id===id)?.points.find(p=>p.year===year));
+  const complete=points.every(p=>p?.value!=null)&&new Set(points.map(p=>p?.basis)).size===1;
+  const row=el('tr'),label=el('th','',`FY${year} ${year<2026?'actual':'adopted'}`);label.scope='row';row.dataset.year=String(year);
+  const value=complete?points.reduce((sum,p)=>sum+p.value,0):null;row.dataset.value=value===null?'':String(value);
+  row.append(label,el('td','money',value===null?'Not verified':money(value)));body.append(row);
+ }
+ table.append(body);header.append(table,el('p','finance-note','Earlier General Fund spending is grouped here to follow the service across years. This is not a restatement of Building Services fund totals or an additional expense. Original account records and sources remain below.'));
+ group.append(header);oldBuilding.before(group);group.append(oldBuilding,newBuilding);
+ for(const [card,text] of [[oldBuilding,'This account ends with the fund move. Compare the combined service totals above.'],[newBuilding,'This account continues Building Services in its dedicated fund. Compare the combined service totals above.']]){
+  const prior=card.querySelector('.finance-prior-comparison');if(prior)prior.textContent=text;card.querySelector('.finance-comparisons')?.setAttribute('hidden','');
+ }
+}
+
+
+const housing=grid.querySelector('#finance-departments-6');
+if(housing){const note=el('aside','finance-note housing-staffing-transfer');note.id='housing-staffing-transfer';note.append(el('strong','','Housing staffing moved between funds'),el('p','','The FY2027 budget explanation says some personnel allocations moved from SHIP/NSP (fund 150) to CDBG (fund 190). A decline in one program’s staffing costs or an increase in the other can reflect this reassignment. The housing programs remain separate; this does not establish a merger or quantify the amount transferred.'));const source=el('a','','City explanation of the staffing transfer');source.href='https://www.panamacity.gov/Archive/ViewFile/Item/1582#page=50';note.append(source);housing.querySelector('h3').after(note);}
 
 }applyMovementNotes();for(const wrapper of grid.querySelectorAll('.finance-overview-interactive'))wrapper.syncSelection()}window.addEventListener('penny-revenue-scope',event=>{const next=event.detail?.scope;if(!['general','citywide'].includes(next)||next===revenueScope)return;revenueScope=next;if(mode==='revenues')render()});render();
 }catch(e){console.error('Dashboard failed to render',e);host.replaceChildren(el('p','','Dashboard data could not load. Reload this page to try again.'))}})();
