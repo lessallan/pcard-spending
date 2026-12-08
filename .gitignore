@@ -267,3 +267,10 @@
 !/analysis/revenue-context/general-fund-source-pages.json
 
 !/analysis/revenue-context/source-manifest.json
+
+# Insurance analysis: aggregate page assets only; private evidence excluded.
+!/docs/insurance/
+/docs/insurance/*
+!/docs/insurance/index.html
+!/docs/insurance/insurance.css
+!/docs/insurance/insurance.js
