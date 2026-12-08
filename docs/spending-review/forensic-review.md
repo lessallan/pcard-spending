@@ -6,26 +6,45 @@
 
 **The scan found a strong duplicate-payment candidate, recurring budget overruns, and purchasing-control exceptions worth investigating. It did not establish fraud, theft, or a quantified loss.** Findings below distinguish recorded facts from explanations that still need documents.
 
-**Status:** Full-population screening of the saved standard ledger, payments, and purchase orders is finished. Individual investigation of every flagged transaction is not finished. Original invoices, approvals, bank evidence, and vendor statements are needed to resolve the priority cases. This is a published analytical review of the December 2 export, not a live audit opinion.
+**Status:** Full-population screening of the saved standard ledger, payments, and purchase orders is finished. Individual investigation of every flagged transaction is not finished. Original invoices, approvals, bank evidence, and vendor statements are needed to resolve the priority cases. This is a published analytical review of the December 2 export, with a December 8 live Oldcastle follow-up. It is not an audit opinion.
 
-## Priority 1 — Possible duplicate payment: Oldcastle, $4,820.59
+## Priority 1 — Strong evidence of duplicate payment: Oldcastle, $4,820.59
 
-Invoice **6300075724**, dated **July 24, 2025**, appears twice for **$4,820.59** under the same expanded-detail vendor, **OLDCASTLE APG SOUTH, INC. dba OLDCASTLE COASTAL**. One stored invoice number has a leading space. The other does not.
+### December 8, 2026 live Tyler follow-up
 
-| Check | Payment date | Payment-register status | Amount |
-|---|---|---|---:|
-| 497319 | August 1, 2025 | Reconciled | $4,820.59 |
-| 497509 | August 8, 2025 | Reconciled | $4,820.59 |
+**Strong evidence of a duplicate payment. We have not confirmed whether the $4,820.59 was recovered.** The amount is an apparent excess payment, not an established unrecovered loss. This is not a finding of fraud or intent.
 
-Both register entries name OLDCASTLE COASTAL. Both invoice allocations hit **347-8135 56500**, which the account master labels **Martin Theatre / FEMA-PA / Construction In Progress**. Separate invoice-entry journals are **2025-00005324** and **2025-00005444**. This survives checks for duplicated allocation rows and voided checks.
+Both paid invoice records open matching three-page scans of Oldcastle invoice **6300075724**, dated July 24, 2025, for Martin Theatre masonry materials. The source invoice identifies PO **2025-00001547**, a July 23 delivery, and a **$4,820.59** total. The scan shows $4,810.42 in items plus a $10.17 charge and $0 tax.
 
-**Why it matters:** The same vendor, normalized invoice number, invoice date, amount, expense account, and two reconciled checks make this substantially stronger than an amount-only match. Total recorded payments are $9,641.18; the possible excess payment is **one payment, $4,820.59**, subject to confirmation and recovery history.
+| Detail | First entry | Second entry |
+|---|---|---|
+| Tyler invoice ID | 460017 | 460227 |
+| Batch | 2025-00000581 | 2025-00000593 |
+| Entry / GL date | July 30, 2025 | August 5, 2025 |
+| Check | 497319 | 497509 |
+| Payment date | August 1, 2025 | August 8, 2025 |
+| Amount | $4,820.59 | $4,820.59 |
+| Current Tyler status | Reconciled | Reconciled |
+| Reconciled date | August 31, 2025 | August 31, 2025 |
 
-**What remains uncertain:** No negative invoice amount was found in the available expanded Oldcastle records. A search of recent standard-ledger descriptions found no vendor/invoice-named recovery, but those descriptions are often generic. Neither search rules out a refund, credit against another invoice, correction, or subsequent recovery.
+Both invoice records remain Paid. Each expanded payment history shows its original reconciled check only; invoice history showed no change entries. These are Tyler statuses, not independently inspected bank-cleared check images.
 
-**Next evidence:** Both original invoice images and AP entry histories, check images/bank clearing evidence, and the vendor statement through the latest date. Determine whether the two records represent the same obligation and whether an overpayment was recovered. Do not infer deliberate circumvention from the leading space alone.
+### Supporting source invoice
 
-**Source references:** `payments-2025.xlsx`, rows **41470 and 41660**; `gl-expanded-detail-2025-07.xlsx`, row **7937** and related allocations; `gl-expanded-detail-2025-08.xlsx`, row **1565** and related allocations. See [invoice evidence](evidence/oldcastle-invoice-allocations.csv) and [payment checks](evidence/oldcastle-payments.csv).
+[Page 1 — invoice identity and materials](./evidence/oldcastle-invoice-page-1.jpg) · [Page 2 — remaining items and fees](./evidence/oldcastle-invoice-page-2.jpg) · [Page 3 — invoice total](./evidence/oldcastle-invoice-page-3.jpg)
+
+These are unaltered screenshots captured December 8, 2026 from Tyler Content Manager displaying **OLDCASTLE 6300075724.pdf**. They show all three source pages with viewer controls and some adjoining-page content. They are not the downloaded original PDF; that download failed. Page 1 and page 3 identify the invoice and total. Small print may be difficult to read at this capture resolution. Both records displayed matching invoice imagery and annotations; this was a visual comparison, not a file-hash comparison, and does not establish two distinct scanned uploads.
+
+### Recovery search and limits
+
+Vendor 13224 invoice activity, July 1, 2025–December 8, 2026, returned seven positive Paid invoices, including both entries above; no negative credit invoice appeared. Receipt Inquiry, August 1, 2025–December 8, 2026, all statuses, returned zero records in each of three separate searches: received-from OLDCASTLE; amount $4,820.59 without a name filter; and description OLDCASTLE without an amount filter.
+
+**No recovery was identified in these searches. That does not prove the money was never recovered.** A vendor-held credit, partial or combined refund, differently named receipt, or adjustment elsewhere remains possible. No vendor statement or independent bank-clearing evidence has been obtained.
+
+**Next evidence:** Oldcastle customer-account activity showing application of both checks and any refund or credit; bank-cleared images for checks 497319 and 497509; and any Finance recovery receipt or journal with supporting documentation. Do not infer deliberate circumvention from the leading space in one stored invoice number.
+
+
+**Archived source references:** payments-2025.xlsx, rows 41470 and 41660; gl-expanded-detail-2025-07.xlsx, row 7937; gl-expanded-detail-2025-08.xlsx, row 1565. Both entries charge account 347-8135 56500. [Invoice allocations](./evidence/oldcastle-invoice-allocations.csv) and [payment records](./evidence/oldcastle-payments.csv) remain available. Total recorded payments: $9,641.18; apparent excess: one $4,820.59 payment.
 
 ## Priority 2 — Legal-services spending exceeded the budget recorded in Tyler in two consecutive years
 
@@ -114,6 +133,6 @@ Screening included all retained standard-ledger rows, but individual document re
 
 The budget screen reconstructs adopted budget plus net adjustments and compares net Journal Entry expenses by account and October–September fiscal year. It does not certify legal appropriation compliance. Vendor trends use exact recorded payee names and nominal dollars, without inflation or workload adjustment; name changes may fragment history. No statistical fraud probability, Benford accusation, or overall loss total is claimed. The method follows the distinction between red flags and established fraud emphasized in [GAO's fraud-risk framework](https://www.gao.gov/assets/gao-15-593sp.pdf).
 
-**Unfinished evidence work:** Original invoices and bank clearing/recovery evidence for the duplicate candidates; full contract and approval histories for the PO cases; final amended budgets and service/output comparisons for potential waste; historical vendor-master changes, bank-account relationships and asset inventories for theft/related-party testing. Those records are not comprehensively present in this archive. The analysis has not established personal benefit, intent, fictitious vendors, missing assets, or price gouging.
+**Unfinished evidence work:** Bank clearing/recovery evidence for Oldcastle (its source invoice has been inspected), original invoices and bank evidence for other duplicate candidates; full contract and approval histories for the PO cases; final amended budgets and service/output comparisons for potential waste; historical vendor-master changes, bank-account relationships and asset inventories for theft/related-party testing. Those records are not comprehensively present in this archive. The analysis has not established personal benefit, intent, fictitious vendors, missing assets, or price gouging.
 
 **Recommended next step:** Resolve the Oldcastle pair first, then the legal-budget variance and Core & Main procurement records. The specific evidence requests above are ready for use; no messages were sent and no records were changed in Tyler. This written review and selected evidence extracts are published on Penny Ping.

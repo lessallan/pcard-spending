@@ -9,3 +9,5 @@ Legal net expense = sum(debit-credit) for Journal Entry rows, grouped into Octob
 The source workbook manifest records archived-file hashes and row counts. It does not provide original workbooks or independently certify their accounting accuracy. Extraction verification compares 850 sampled rows with a separate parser. Download-manifest.json hashes the downloadable CSVs.
 
 Unresolved candidate queues, staff identities, bank-account labels, raw private datasets and unrelated transaction records are not included. Findings remain unresolved pending original source documents.
+
+December 8 live follow-up: oldcastle-invoice-page-1.jpg through oldcastle-invoice-page-3.jpg are unaltered viewer screenshots of the three-page source invoice, not downloaded originals. No independently inspected bank documents are included. Both checks remain reconciled in Tyler. WE HAVE NOT CONFIRMED WHETHER THE $4,820.59 WAS RECOVERED. See ../oldcastle-followup.html for search scope and limitations. The download manifest also hashes these screenshots.

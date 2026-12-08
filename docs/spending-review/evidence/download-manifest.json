@@ -53,5 +53,26 @@
     "file": "source-workbook-manifest.csv",
     "rows": 170,
     "sha256": "7911276c3ec781ea2f4dd0c7fe6377bd9b4eeedf46d4c60c278701f69617b593"
+  },
+  {
+    "file": "oldcastle-invoice-page-1.jpg",
+    "kind": "source-invoice-viewer-screenshot",
+    "source_page": 1,
+    "captured": "2026-12-08",
+    "sha256": "c3bb5a2b597e00ee899bb495db05486ab8a893c5feb61839e72fb9b52e737bf5"
+  },
+  {
+    "file": "oldcastle-invoice-page-2.jpg",
+    "kind": "source-invoice-viewer-screenshot",
+    "source_page": 2,
+    "captured": "2026-12-08",
+    "sha256": "ab9172df8771f3ea98965f0a78391d3f208c1a685dfcd1c33965f92911f2735b"
+  },
+  {
+    "file": "oldcastle-invoice-page-3.jpg",
+    "kind": "source-invoice-viewer-screenshot",
+    "source_page": 3,
+    "captured": "2026-12-08",
+    "sha256": "fffe157a191df239129d25c703e9d9c6e7bb6ea9d1b004b54de49d76cd824306"
   }
 ]
