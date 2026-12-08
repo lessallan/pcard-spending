@@ -1,15 +1,4 @@
 'use strict';
-const copyButton = document.getElementById('copy-request');
-copyButton.addEventListener('click', async () => {
-  const status = document.getElementById('copy-status');
-  try {
-    await navigator.clipboard.writeText(document.getElementById('request-text').textContent.trim());
-    status.textContent = 'Request text copied. Nothing has been sent.';
-  } catch {
-    status.textContent = 'Could not copy automatically. Select and copy the request text above. Nothing has been sent.';
-  }
-});
-
 const historyData = JSON.parse(document.getElementById('history-data').textContent);
 const periodControl = document.getElementById('period');
 const yearControl = document.getElementById('selected-year');
@@ -54,7 +43,7 @@ function renderComparison() {
     content += `<tr><th scope="row">${name}</th>${prior ? `<td data-label="${year - 1}">${money(sign * prior[key])}</td>` : ''}<td data-label="${year}">${money(sign * current[key])}</td>${prior ? `<td data-label="Effect on change">${signed(sign * (current[key] - prior[key]))}</td>` : ''}</tr>`;
   }
   content += `</tbody><tfoot><tr><th scope="row">Total net expense</th>${prior ? `<td data-label="${year - 1}">${money(prior.net_expense_cents)}</td>` : ''}<td data-label="${year}">${money(current.net_expense_cents)}</td>${prior ? `<td data-label="Total change">${signed(current.net_expense_cents - prior.net_expense_cents)}</td>` : ''}</tr></tfoot></table></div>`;
-  content += `<p class="meta">Debits add to expense; credits subtract. Negative credit amounts above show that subtraction. Zero means no matching amount in the extract. Account codes are kept because their historical use needs confirmation.</p><p class="unknown-note"><strong>Cause remains unknown.</strong> This explains the accounting change, not changes in enrollment, prices, care, benefits or recoveries. <a href="#source-history">Source and method</a></p>`;
+  content += `<p class="meta">Credits subtract from expense. Account codes are shown because their historical use needs confirmation.</p>`;
   document.getElementById('comparison-content').innerHTML = content;
 }
 periodControl.addEventListener('change', renderComparison);
