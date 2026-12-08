@@ -1,30 +1,15 @@
 'use strict';
 const historyData = JSON.parse(document.getElementById('history-data').textContent);
 const periodControl = document.getElementById('period');
-const yearControl = document.getElementById('selected-year');
 const money = cents => new Intl.NumberFormat('en-US', {style:'currency',currency:'USD'}).format(cents / 100);
 const signed = cents => (cents > 0 ? '+' : cents < 0 ? '−' : '') + money(Math.abs(cents));
-function renderComparison() {
-  const year = Number(yearControl.value);
+function comparisonContent(year) {
   const scope = periodControl.value;
   const series = historyData[scope];
   const current = series[year];
   const prior = series[year - 1];
   const label = scope === 'fiscal' ? 'FY' : 'Jan–Nov ';
-  const peak = Math.max(...Object.values(series).map(row => row.net_expense_cents));
-  document.getElementById('period-note').textContent = scope === 'fiscal'
-    ? 'Fiscal years end September 30: FY2026 covers October 1, 2025–September 30, 2026. Calendar 2026 is incomplete.'
-    : 'January 1–November 30 in each calendar year. These are 11-month totals, not full-year totals or annualized estimates.';
-  document.querySelectorAll('.year-bar').forEach(button => {
-    const value = series[button.dataset.year].net_expense_cents;
-    button.setAttribute('aria-pressed', String(Number(button.dataset.year) === year));
-    button.setAttribute('aria-label', `${label}${button.dataset.year}, ${money(value)}. ${button.dataset.year === '2008' ? 'View baseline' : 'Compare with previous year'}`);
-    button.querySelector('strong').textContent = money(value);
-    button.querySelector('.history-track span').style.width = `${value / peak * 100}%`;
-  });
-  document.getElementById('previous-year').disabled = year === 2008;
-  document.getElementById('next-year').disabled = year === 2026;
-  let content = `<h2 id="comparison-title" tabindex="-1">${prior ? `${label}${year - 1} → ${label}${year}` : `${label}${year} baseline`}</h2>`;
+  let content = `<h3>${prior ? `${label}${year - 1} → ${label}${year}` : `${label}${year} baseline`}</h3>`;
   if (!prior) {
     content += `<p class="change-total">${money(current.net_expense_cents)}</p><p>First complete year in this comparison. The 2007 extract starts in September, so a comparable preceding year is unavailable.</p>`;
   } else {
@@ -44,16 +29,25 @@ function renderComparison() {
   }
   content += `</tbody><tfoot><tr><th scope="row">Total net expense</th>${prior ? `<td data-label="${year - 1}">${money(prior.net_expense_cents)}</td>` : ''}<td data-label="${year}">${money(current.net_expense_cents)}</td>${prior ? `<td data-label="Total change">${signed(current.net_expense_cents - prior.net_expense_cents)}</td>` : ''}</tr></tfoot></table></div>`;
   content += `<p class="meta">Credits subtract from expense. Account codes are shown because their historical use needs confirmation.</p>`;
-  document.getElementById('comparison-content').innerHTML = content;
+  return content;
 }
-periodControl.addEventListener('change', renderComparison);
-yearControl.addEventListener('change', renderComparison);
-for (const [id, step] of [['previous-year', -1], ['next-year', 1]]) {
-  document.getElementById(id).addEventListener('click', () => { yearControl.value = String(Number(yearControl.value) + step); renderComparison(); });
+function updateYears() {
+  const series = historyData[periodControl.value];
+  const peak = Math.max(...Object.values(series).map(row => row.net_expense_cents));
+  document.getElementById('period-note').textContent = periodControl.value === 'fiscal'
+    ? 'Fiscal years end September 30: FY2026 covers October 1, 2025–September 30, 2026. Calendar 2026 is incomplete.'
+    : 'January 1–November 30 in each calendar year. These are 11-month totals, not full-year totals or annualized estimates.';
+  document.querySelectorAll('.year-accordion').forEach(item => {
+    const year = Number(item.dataset.year);
+    const value = series[year].net_expense_cents;
+    item.querySelector('summary strong').textContent = money(value);
+    item.querySelector('.history-track span').style.width = `${value / peak * 100}%`;
+    item.querySelector('.year-comparison').innerHTML = comparisonContent(year);
+  });
 }
-document.querySelectorAll('.year-bar').forEach(button => button.addEventListener('click', () => {
-  yearControl.value = button.dataset.year;
-  renderComparison();
-  if (window.matchMedia('(max-width:1100px)').matches) { document.getElementById('comparison-title').focus({preventScroll:true}); document.getElementById('year-detail').scrollIntoView({block:'start'}); }
+document.querySelectorAll('.year-accordion').forEach(item => item.addEventListener('toggle', () => {
+  item.querySelector('.accordion-mark').textContent = item.open ? '−' : '+';
+  if (item.open) document.querySelectorAll('.year-accordion').forEach(other => { if (other !== item) other.open = false; });
 }));
-renderComparison();
+periodControl.addEventListener('change', updateYears);
+updateYears();
