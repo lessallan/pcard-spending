@@ -12,11 +12,11 @@ function comparisonContent(year) {
   const label = scope === 'fiscal' ? 'FY' : 'Jan–Nov ';
   let content = `<h3>${prior ? `${label}${year - 1} → ${label}${year}` : `${label}${year} baseline`}</h3>`;
   if (!prior) {
-    content += `<p class="change-total">${money(current.net_expense_cents)}</p><p>First complete year in this comparison. The 2007 extract starts in September, so a comparable preceding year is unavailable.</p>`;
+    content += `<p class="change-total">${money(current.net_expense_cents)}</p><p>First complete year; no comparable 2007 total.</p>`;
   } else {
     const delta = current.net_expense_cents - prior.net_expense_cents;
     const pct = prior.net_expense_cents ? Math.abs(delta / prior.net_expense_cents * 100).toFixed(1) : null;
-    content += `<p class="change-total">${signed(delta)}</p><p>${pct === null ? 'Percentage change unavailable: prior total is zero.' : `${pct}% ${delta < 0 ? 'decrease' : delta > 0 ? 'increase' : 'change'} in recorded expenses.`}</p><p class="comparison-amounts">${money(prior.net_expense_cents)} → ${money(current.net_expense_cents)}</p>`;
+    content += `<p class="change-total">${signed(delta)}</p><p>${pct === null ? 'Percentage change unavailable: prior total is zero.' : `${pct}% ${delta < 0 ? 'decrease' : delta > 0 ? 'increase' : 'change'} in expenses.`}</p><p class="comparison-amounts">${money(prior.net_expense_cents)} → ${money(current.net_expense_cents)}</p>`;
   }
   const parts = [
     ['53100 · Gross debits', 'claims_debits_cents', 1],
@@ -29,21 +29,21 @@ function comparisonContent(year) {
     content += `<tr><th scope="row">${name}</th>${prior ? `<td data-label="${year - 1}">${money(sign * prior[key])}</td>` : ''}<td data-label="${year}">${money(sign * current[key])}</td>${prior ? `<td data-label="Effect on change">${signed(sign * (current[key] - prior[key]))}</td>` : ''}</tr>`;
   }
   content += `</tbody><tfoot><tr><th scope="row">Total net expense</th>${prior ? `<td data-label="${year - 1}">${money(prior.net_expense_cents)}</td>` : ''}<td data-label="${year}">${money(current.net_expense_cents)}</td>${prior ? `<td data-label="Total change">${signed(current.net_expense_cents - prior.net_expense_cents)}</td>` : ''}</tr></tfoot></table></div>`;
-  content += `<p class="meta">Credits subtract from expense. Account codes are shown because their historical use needs confirmation.</p>`;
+  content += `<p class="meta">Credits reduce expense.</p>`;
   const staffing = staffWageData.staffing[year];
-  content += '<h3 class="staff-cost-heading">Staffing and cost reference</h3><div class="table-wrap"><table><thead><tr><th scope="col">Staffing measure</th><th scope="col">Count</th><th scope="col">Insurance expense ÷ count</th></tr></thead><tbody>';
+  content += '<h3 class="staff-cost-heading">Staffing and wages</h3><div class="table-wrap"><table><thead><tr><th scope="col">Staffing measure</th><th scope="col">Count</th><th scope="col">Insurance expense ÷ count</th></tr></thead><tbody>';
   staffing.forEach(row => {content += `<tr><th scope="row">${row.basis}</th><td data-label="Count">${row.count}</td><td data-label="Insurance expense ÷ count">${money(current.net_expense_cents / row.count)}</td></tr>`;});
-  content += '</tbody></table></div><p class="meta">This ratio uses the selected expense period. It is not cost per insured person. The staffing count is an annual budget reference, not average enrollment.</p>';
-  if (year === 2024) content += '<p class="meta">The two 2024 staffing sources disagree. Neither is substituted for the other.</p>';
-  content += `<p><strong>Full FY${year} recorded wages:</strong> ${money(staffWageData.wages[year])}, including overtime and excluding benefits. <a href="#source-staffing">Sources and definitions</a></p>`;
+  content += '</tbody></table></div><p class="meta">Selected-period expense ÷ annual budgeted staffing; not cost per insured person.</p>';
+  if (year === 2024) content += '<p class="meta">2024 staffing sources disagree; both are shown.</p>';
+  content += `<p><strong>Full FY${year} recorded wages:</strong> ${money(staffWageData.wages[year])} (including overtime). <a href="#source-staffing">Source</a></p>`;
   return content;
 }
 function updateYears() {
   const series = historyData[periodControl.value];
   const peak = Math.max(...Object.values(series).map(row => row.net_expense_cents));
   document.getElementById('period-note').textContent = periodControl.value === 'fiscal'
-    ? 'Fiscal years end September 30: FY2026 covers October 1, 2025–September 30, 2026. Calendar 2026 is incomplete.'
-    : 'January 1–November 30 in each calendar year. These are 11-month totals, not full-year totals or annualized estimates.';
+    ? 'Fiscal years end September 30.'
+    : 'January–November only; not annualized.';
   document.querySelectorAll('.year-accordion').forEach(item => {
     const year = Number(item.dataset.year);
     const value = series[year].net_expense_cents;
