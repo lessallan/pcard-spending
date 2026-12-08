@@ -1,0 +1,57 @@
+[
+  {
+    "file": "oldcastle-payments.csv",
+    "rows": 2,
+    "sha256": "4643c91a37a7eba8805a1a8d09a7cb5589866e8d1bec86e505121a1fe88a28f0"
+  },
+  {
+    "file": "oldcastle-invoice-allocations.csv",
+    "rows": 8,
+    "sha256": "1e14fcc5244b17c6683cbb91aa2a9488e8061d9ae23bb89c5595ab7d10e14198"
+  },
+  {
+    "file": "legal-services-ledger.csv",
+    "rows": 115,
+    "sha256": "aeab9f9305e6109618343a4ca65749909ef1cbba0f78128b9d14d5c0e0ae0300"
+  },
+  {
+    "file": "legal-services-history.csv",
+    "rows": 57,
+    "sha256": "d0bc1fe81c66a5b0ad6ca8faa1ebe059dd263ec4cdd188f403c270d65f910833"
+  },
+  {
+    "file": "core-main-orders.csv",
+    "rows": 2,
+    "sha256": "2224fa3044308e35c572447f4164071464a000ad87f2c88ebc31bc3b894c4e5d"
+  },
+  {
+    "file": "core-main-descriptions.csv",
+    "rows": 6,
+    "sha256": "344788c8475479924d06c723a20a40161df505ac9dbafe138f623285cb0343fa"
+  },
+  {
+    "file": "ace-payments.csv",
+    "rows": 6,
+    "sha256": "a28760601dc677ddc96105e8d041920bc5ab61e73c4dc609e0319fb479aee047"
+  },
+  {
+    "file": "ace-order.csv",
+    "rows": 1,
+    "sha256": "3259433cda7cecf1f342ddeccdd30b026345eba378a82435faf4eb593c548eb1"
+  },
+  {
+    "file": "fire-overtime-budget.csv",
+    "rows": 2,
+    "sha256": "8946353ba912aeaf7308995ad5bb9842316e06bdd09e42247860d228c5cd3e72"
+  },
+  {
+    "file": "card-settlement-open-records.csv",
+    "rows": 73,
+    "sha256": "13ba38037d32986db2d938ad118abdc72c2f10d44176b200cd06354850025ad8"
+  },
+  {
+    "file": "source-workbook-manifest.csv",
+    "rows": 170,
+    "sha256": "eecfebddabe05160bf0ddb0587eeba2fdc3b3d3a8515f7e720c02f38b71eec6a"
+  }
+]

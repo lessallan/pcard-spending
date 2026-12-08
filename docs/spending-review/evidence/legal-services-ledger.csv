@@ -1,0 +1,116 @@
+file,row,date,account,journal_type,subledger,journal,description,debit,credit
+gl-transactions-2024-H2.xlsx,25626,2024-10-01,001-1400 53100,Adopted Budget,Annual Budget,2025-00000001,Post Final Adopted Budget,100000000,0
+gl-transactions-2024-H2.xlsx,38177,2024-11-19,001-1400 53100,Journal Entry,Accounts Payable,2025-00000811,A/P Invoice Entry,282250,0
+gl-transactions-2024-H2.xlsx,38178,2024-11-19,001-1400 53100,Journal Entry,Accounts Payable,2025-00003412,Change AP Invoice Post,71500,0
+gl-transactions-2024-H2.xlsx,38179,2024-11-19,001-1400 53100,Journal Entry,Accounts Payable,2025-00003412,Change AP Invoice Post,0,71500
+gl-transactions-2024-H2.xlsx,38329,2024-11-20,001-1400 53100,Journal Entry,Accounts Payable,2025-00000811,A/P Invoice Entry,9821850,0
+gl-transactions-2024-H2.xlsx,38330,2024-11-20,001-1400 53100,Journal Entry,Accounts Payable,2025-00000811,A/P Invoice Entry,557500,0
+gl-transactions-2024-H2.xlsx,38331,2024-11-20,001-1400 53100,Journal Entry,Accounts Payable,2025-00004972,Change AP Invoice Post,557500,0
+gl-transactions-2024-H2.xlsx,38332,2024-11-20,001-1400 53100,Journal Entry,Accounts Payable,2025-00004972,Change AP Invoice Post,0,557500
+gl-transactions-2024-H2.xlsx,39489,2024-11-24,001-1400 53100,Journal Entry,Accounts Payable,2025-00003004,Change AP Invoice Post,123250,0
+gl-transactions-2024-H2.xlsx,43057,2024-12-10,001-1400 53100,Journal Entry,Accounts Payable,2025-00001118,A/P Invoice Entry,2012125,0
+gl-transactions-2024-H2.xlsx,44266,2024-12-16,001-1400 53100,Journal Entry,Accounts Payable,2025-00001220,A/P Invoice Entry,1588500,0
+gl-transactions-2024-H2.xlsx,44267,2024-12-16,001-1400 53100,Journal Entry,Accounts Payable,2025-00003413,Change AP Invoice Post,236500,0
+gl-transactions-2024-H2.xlsx,44268,2024-12-16,001-1400 53100,Journal Entry,Accounts Payable,2025-00003413,Change AP Invoice Post,0,236500
+gl-transactions-2024-H2.xlsx,45069,2024-12-19,001-1400 53100,Journal Entry,Accounts Payable,2025-00001220,A/P Invoice Entry,3350000,0
+gl-transactions-2024-H2.xlsx,46068,2024-12-26,001-1400 53100,Journal Entry,Accounts Payable,2025-00001269,A/P Invoice Entry,7820100,0
+gl-transactions-2025-H1.xlsx,2195,2025-01-10,001-1400 53100,Journal Entry,Accounts Payable,2025-00001642,A/P Invoice Entry,581060,0
+gl-transactions-2025-H1.xlsx,2469,2025-01-13,001-1400 53100,Journal Entry,Accounts Payable,2025-00001642,A/P Invoice Entry,311375,0
+gl-transactions-2025-H1.xlsx,2796,2025-01-14,001-1400 53100,Journal Entry,Accounts Payable,2025-00003415,Change AP Invoice Post,0,314050
+gl-transactions-2025-H1.xlsx,2797,2025-01-14,001-1400 53100,Journal Entry,Accounts Payable,2025-00003415,Change AP Invoice Post,314050,0
+gl-transactions-2025-H1.xlsx,2798,2025-01-14,001-1400 53100,Journal Entry,Accounts Payable,2025-00001642,A/P Invoice Entry,314050,0
+gl-transactions-2025-H1.xlsx,4086,2025-01-21,001-1400 53100,Journal Entry,Accounts Payable,2025-00001682,A/P Invoice Entry,6568950,0
+gl-transactions-2025-H1.xlsx,5280,2025-01-28,001-1400 53100,Journal Entry,Accounts Payable,2025-00001798,A/P Invoice Entry,7500,0
+gl-transactions-2025-H1.xlsx,7249,2025-02-04,001-1400 53100,Journal Entry,Accounts Payable,2025-00001937,A/P Invoice Entry,168164,0
+gl-transactions-2025-H1.xlsx,9148,2025-02-12,001-1400 53100,Journal Entry,Accounts Payable,2025-00002039,A/P Invoice Entry,405500,0
+gl-transactions-2025-H1.xlsx,10415,2025-02-18,001-1400 53100,Journal Entry,Accounts Payable,2025-00002145,A/P Invoice Entry,3464500,0
+gl-transactions-2025-H1.xlsx,12122,2025-02-26,001-1400 53100,Journal Entry,Accounts Payable,2025-00002243,A/P Invoice Entry,8487200,0
+gl-transactions-2025-H1.xlsx,12123,2025-02-26,001-1400 53100,Journal Entry,Accounts Payable,2025-00002243,A/P Invoice Entry,1053050,0
+gl-transactions-2025-H1.xlsx,14179,2025-03-05,001-1400 53100,Journal Entry,Accounts Payable,2025-00002385,A/P Invoice Entry,743000,0
+gl-transactions-2025-H1.xlsx,14180,2025-03-05,001-1400 53100,Journal Entry,Revenue Accounting,2025-00002366,Revenue Collection Payment Post,0,4887640
+gl-transactions-2025-H1.xlsx,16153,2025-03-12,001-1400 53100,Journal Entry,Accounts Payable,2025-00002553,A/P Invoice Entry,13750,0
+gl-transactions-2025-H1.xlsx,16154,2025-03-12,001-1400 53100,Journal Entry,Accounts Payable,2025-00002553,A/P Invoice Entry,8250,0
+gl-transactions-2025-H1.xlsx,17472,2025-03-18,001-1400 53100,Journal Entry,Accounts Payable,2025-00002668,A/P Invoice Entry,32678,0
+gl-transactions-2025-H1.xlsx,19306,2025-03-26,001-1400 53100,Journal Entry,Accounts Payable,2025-00002843,A/P Invoice Entry,8604700,0
+gl-transactions-2025-H1.xlsx,21377,2025-04-02,001-1400 53100,Journal Entry,Accounts Payable,2025-00003044,A/P Invoice Entry,2028100,0
+gl-transactions-2025-H1.xlsx,23037,2025-04-09,001-1400 53100,Journal Entry,Accounts Payable,2025-00003184,A/P Invoice Entry,595500,0
+gl-transactions-2025-H1.xlsx,23038,2025-04-09,001-1400 53100,Journal Entry,Accounts Payable,2025-00003184,A/P Invoice Entry,12500,0
+gl-transactions-2025-H1.xlsx,23480,2025-04-10,001-1400 53100,Journal Entry,Accounts Payable,2025-00003184,A/P Invoice Entry,632000,0
+gl-transactions-2025-H1.xlsx,25848,2025-04-21,001-1400 53100,Journal Entry,Accounts Payable,2025-00003433,A/P Invoice Entry,1539400,0
+gl-transactions-2025-H1.xlsx,27900,2025-04-30,001-1400 53100,Journal Entry,Accounts Payable,2025-00003627,A/P Invoice Entry,9526050,0
+gl-transactions-2025-H1.xlsx,27901,2025-04-30,001-1400 53100,Journal Entry,Accounts Payable,2025-00003627,A/P Invoice Entry,15500,0
+gl-transactions-2025-H1.xlsx,32504,2025-05-16,001-1400 53100,Journal Entry,Accounts Payable,2025-00003999,A/P Invoice Entry,1203050,0
+gl-transactions-2025-H1.xlsx,34572,2025-05-28,001-1400 53100,Journal Entry,Accounts Payable,2025-00004096,A/P Invoice Entry,8374500,0
+gl-transactions-2025-H1.xlsx,35249,2025-05-30,001-1400 53100,Journal Entry,Accounts Payable,2025-00004229,A/P Invoice Entry,316250,0
+gl-transactions-2025-H1.xlsx,35250,2025-05-30,001-1400 53100,Journal Entry,Accounts Payable,2025-00004229,A/P Invoice Entry,13750,0
+gl-transactions-2025-H1.xlsx,38214,2025-06-11,001-1400 53100,Journal Entry,Accounts Payable,2025-00004417,A/P Invoice Entry,876790,0
+gl-transactions-2025-H1.xlsx,39356,2025-06-16,001-1400 53100,Journal Entry,Accounts Payable,2025-00004521,A/P Invoice Entry,34750,0
+gl-transactions-2025-H1.xlsx,40465,2025-06-20,001-1400 53100,Journal Entry,Accounts Payable,2025-00004711,A/P Invoice Entry,231000,0
+gl-transactions-2025-H1.xlsx,40466,2025-06-20,001-1400 53100,Journal Entry,Accounts Payable,2025-00004711,A/P Invoice Entry,8250,0
+gl-transactions-2025-H1.xlsx,40896,2025-06-23,001-1400 53100,Journal Entry,Accounts Payable,2025-00004711,A/P Invoice Entry,8176300,0
+gl-transactions-2025-H2.xlsx,1117,2025-07-07,001-1400 53100,Journal Entry,Accounts Payable,2025-00004929,A/P Invoice Entry,143405,0
+gl-transactions-2025-H2.xlsx,5593,2025-07-25,001-1400 53100,Journal Entry,Accounts Payable,2025-00005324,A/P Invoice Entry,116850,0
+gl-transactions-2025-H2.xlsx,6067,2025-07-29,001-1400 53100,Journal Entry,Accounts Payable,2025-00005324,A/P Invoice Entry,12500,0
+gl-transactions-2025-H2.xlsx,6281,2025-07-30,001-1400 53100,Journal Entry,Accounts Payable,2025-00005324,A/P Invoice Entry,9691750,0
+gl-transactions-2025-H2.xlsx,6282,2025-07-30,001-1400 53100,Journal Entry,Accounts Payable,2025-00005324,A/P Invoice Entry,13750,0
+gl-transactions-2025-H2.xlsx,11471,2025-08-20,001-1400 53100,Journal Entry,Accounts Payable,2025-00005673,A/P Invoice Entry,68750,0
+gl-transactions-2025-H2.xlsx,12770,2025-08-26,001-1400 53100,Journal Entry,Accounts Payable,2025-00005828,A/P Invoice Entry,8953000,0
+gl-transactions-2025-H2.xlsx,12996,2025-08-27,001-1400 53100,Journal Entry,Accounts Payable,2025-00005828,A/P Invoice Entry,352500,0
+gl-transactions-2025-H2.xlsx,12997,2025-08-27,001-1400 53100,Journal Entry,Accounts Payable,2025-00005828,A/P Invoice Entry,16500,0
+gl-transactions-2025-H2.xlsx,21550,2025-09-30,001-1400 53100,Journal Entry,General Ledger,2025-00006902,FY25 Expense Accrual,10841300,0
+gl-transactions-2025-H2.xlsx,21551,2025-09-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00000206,A/P Invoice Entry,9503100,0
+gl-transactions-2025-H2.xlsx,21552,2025-09-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00000381,A/P Invoice Entry,250000,0
+gl-transactions-2025-H2.xlsx,21553,2025-09-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00000381,A/P Invoice Entry,926350,0
+gl-transactions-2025-H2.xlsx,21554,2025-09-30,001-1400 53100,Journal Entry,Accounts Payable,2025-00006537,A/P Invoice Entry,22500,0
+gl-transactions-2025-H2.xlsx,21555,2025-09-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00000103,A/P Invoice Entry,884750,0
+gl-transactions-2025-H2.xlsx,21556,2025-09-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00000464,A/P Invoice Entry,644500,0
+gl-transactions-2025-H2.xlsx,21557,2025-09-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00000735,A/P Invoice Entry,1123219,0
+gl-transactions-2025-H2.xlsx,25915,2025-10-01,001-1400 53100,Adopted Budget,Annual Budget,2026-00000003,Post Adopted Budget,85000000,0
+gl-transactions-2025-H2.xlsx,25916,2025-10-01,001-1400 53100,Journal Entry,General Ledger,2026-00002183,Rv FY25 Expense Accrual (25-6902),0,10841300
+gl-transactions-2025-H2.xlsx,36241,2025-11-10,001-1400 53100,Journal Entry,Accounts Payable,2026-00000554,A/P Invoice Entry,10335600,0
+gl-transactions-2025-H2.xlsx,37816,2025-11-18,001-1400 53100,Journal Entry,Accounts Payable,2026-00000673,A/P Invoice Entry,1046350,0
+gl-transactions-2025-H2.xlsx,38863,2025-11-21,001-1400 53100,Journal Entry,Accounts Payable,2026-00000735,A/P Invoice Entry,7083333,0
+gl-transactions-2025-H2.xlsx,41238,2025-12-03,001-1400 53100,Journal Entry,Accounts Payable,2026-00000825,A/P Invoice Entry,7083333,0
+gl-transactions-2025-H2.xlsx,42690,2025-12-10,001-1400 53100,Journal Entry,Accounts Payable,2026-00000929,A/P Invoice Entry,426950,0
+gl-transactions-2025-H2.xlsx,44039,2025-12-16,001-1400 53100,Journal Entry,Accounts Payable,2026-00001036,A/P Invoice Entry,713350,0
+gl-transactions-2025-H2.xlsx,46015,2025-12-23,001-1400 53100,Journal Entry,Accounts Payable,2026-00001154,A/P Invoice Entry,7500,0
+gl-transactions-2025-H2.xlsx,46701,2025-12-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00001273,A/P Invoice Entry,7083333,0
+gl-transactions-2026-through-12-02.xlsx,9734,2026-02-17,001-1400 53100,Journal Entry,Accounts Payable,2026-00001914,A/P Invoice Entry,7083333,0
+gl-transactions-2026-through-12-02.xlsx,11166,2026-02-23,001-1400 53100,Journal Entry,Accounts Payable,2026-00002091,A/P Invoice Entry,442500,0
+gl-transactions-2026-through-12-02.xlsx,11498,2026-02-25,001-1400 53100,Journal Entry,Accounts Payable,2026-00002091,A/P Invoice Entry,1241123,0
+gl-transactions-2026-through-12-02.xlsx,14869,2026-03-10,001-1400 53100,Journal Entry,Accounts Payable,2026-00002293,A/P Invoice Entry,7083333,0
+gl-transactions-2026-through-12-02.xlsx,19138,2026-03-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00002561,A/P Invoice Entry,429900,0
+gl-transactions-2026-through-12-02.xlsx,19139,2026-03-30,001-1400 53100,Journal Entry,Accounts Payable,2026-00002561,A/P Invoice Entry,7083333,0
+gl-transactions-2026-through-12-02.xlsx,21360,2026-04-08,001-1400 53100,Journal Entry,Accounts Payable,2026-00002714,A/P Invoice Entry,279500,0
+gl-transactions-2026-through-12-02.xlsx,22919,2026-04-15,001-1400 53100,Journal Entry,Accounts Payable,2026-00002822,A/P Invoice Entry,11550,0
+gl-transactions-2026-through-12-02.xlsx,25364,2026-04-27,001-1400 53100,Journal Entry,Accounts Payable,2026-00002992,A/P Invoice Entry,571650,0
+gl-transactions-2026-through-12-02.xlsx,27052,2026-05-04,001-1400 53100,Journal Entry,Accounts Payable,2026-00003088,A/P Invoice Entry,7083333,0
+gl-transactions-2026-through-12-02.xlsx,28451,2026-05-11,001-1400 53100,Journal Entry,Accounts Payable,2026-00003196,A/P Invoice Entry,15750,0
+gl-transactions-2026-through-12-02.xlsx,31124,2026-05-22,001-1400 53100,Journal Entry,Accounts Payable,2026-00003359,A/P Invoice Entry,965850,0
+gl-transactions-2026-through-12-02.xlsx,32328,2026-05-29,001-1400 53100,Journal Entry,Accounts Payable,2026-00003498,A/P Invoice Entry,712500,0
+gl-transactions-2026-through-12-02.xlsx,32955,2026-06-02,001-1400 53100,Journal Entry,Accounts Payable,2026-00003498,A/P Invoice Entry,9946233,0
+gl-transactions-2026-through-12-02.xlsx,34152,2026-06-08,001-1400 53100,Journal Entry,Accounts Payable,2026-00003668,A/P Invoice Entry,5417700,0
+gl-transactions-2026-through-12-02.xlsx,37770,2026-06-26,001-1400 53100,Journal Entry,Accounts Payable,2026-00004004,A/P Invoice Entry,1423500,0
+gl-transactions-2026-through-12-02.xlsx,39545,2026-07-07,001-1400 53100,Journal Entry,Accounts Payable,2026-00004087,A/P Invoice Entry,1095350,0
+gl-transactions-2026-through-12-02.xlsx,39727,2026-07-08,001-1400 53100,Journal Entry,Accounts Payable,2026-00004087,A/P Invoice Entry,7083333,0
+gl-transactions-2026-through-12-02.xlsx,41024,2026-07-15,001-1400 53100,Journal Entry,Accounts Payable,2026-00004253,A/P Invoice Entry,578700,0
+gl-transactions-2026-through-12-02.xlsx,42002,2026-07-20,001-1400 53100,Journal Entry,Accounts Payable,2026-00004365,A/P Invoice Entry,2437750,0
+gl-transactions-2026-through-12-02.xlsx,43427,2026-07-28,001-1400 53100,Journal Entry,Accounts Payable,2026-00004435,A/P Invoice Entry,13000,0
+gl-transactions-2026-through-12-02.xlsx,44160,2026-07-31,001-1400 53100,Journal Entry,Accounts Payable,2026-00004519,A/P Invoice Entry,6413850,0
+gl-transactions-2026-through-12-02.xlsx,44494,2026-08-03,001-1400 53100,Journal Entry,Accounts Payable,2026-00004519,A/P Invoice Entry,802500,0
+gl-transactions-2026-through-12-02.xlsx,44868,2026-08-05,001-1400 53100,Journal Entry,Accounts Payable,2026-00004519,A/P Invoice Entry,7083333,0
+gl-transactions-2026-through-12-02.xlsx,46124,2026-08-12,001-1400 53100,Journal Entry,Accounts Payable,2026-00004656,A/P Invoice Entry,1425000,0
+gl-transactions-2026-through-12-02.xlsx,47170,2026-08-17,001-1400 53100,Journal Entry,Accounts Payable,2026-00004748,A/P Invoice Entry,70335,0
+gl-transactions-2026-through-12-02.xlsx,48561,2026-08-24,001-1400 53100,Journal Entry,Accounts Payable,2026-00004829,A/P Invoice Entry,1629700,0
+gl-transactions-2026-through-12-02.xlsx,49919,2026-08-31,001-1400 53100,Journal Entry,Accounts Payable,2026-00004924,A/P Invoice Entry,721500,0
+gl-transactions-2026-through-12-02.xlsx,50379,2026-09-01,001-1400 53100,Journal Entry,Accounts Payable,2026-00004924,A/P Invoice Entry,7083333,0
+gl-transactions-2026-through-12-02.xlsx,52768,2026-09-15,001-1400 53100,Journal Entry,Accounts Payable,2026-00005143,A/P Invoice Entry,1250000,0
+gl-transactions-2026-through-12-02.xlsx,54031,2026-09-22,001-1400 53100,Journal Entry,Accounts Payable,2026-00005219,A/P Invoice Entry,2496600,0
+gl-transactions-2026-through-12-02.xlsx,54173,2026-09-23,001-1400 53100,Journal Entry,Accounts Payable,2026-00005219,A/P Invoice Entry,137125,0
+gl-transactions-2026-through-12-02.xlsx,55074,2026-09-28,001-1400 53100,Journal Entry,Accounts Payable,2026-00005311,A/P Invoice Entry,11843283,0
+gl-transactions-2026-through-12-02.xlsx,55601,2026-09-30,001-1400 53100,Journal Entry,Accounts Payable,2027-00000299,A/P Invoice Entry,4402000,0
+gl-transactions-2026-through-12-02.xlsx,55602,2026-09-30,001-1400 53100,Journal Entry,Accounts Payable,2027-00000299,A/P Invoice Entry,15900,0
+gl-transactions-2026-through-12-02.xlsx,55603,2026-09-30,001-1400 53100,Journal Entry,Accounts Payable,2027-00000299,A/P Invoice Entry,63600,0
+gl-transactions-2026-through-12-02.xlsx,55604,2026-09-30,001-1400 53100,Journal Entry,Accounts Payable,2027-00000299,A/P Invoice Entry,2662100,0
+gl-transactions-2026-through-12-02.xlsx,55605,2026-09-30,001-1400 53100,Journal Entry,Accounts Payable,2027-00000230,A/P Invoice Entry,11186200,0
+gl-transactions-2026-through-12-02.xlsx,55606,2026-09-30,001-1400 53100,Journal Entry,Accounts Payable,2027-00000417,A/P Invoice Entry,120000,0
