@@ -1,5 +1,6 @@
 'use strict';
 const historyData = JSON.parse(document.getElementById('history-data').textContent);
+const staffWageData = JSON.parse(document.getElementById('staff-wage-data').textContent);
 const periodControl = document.getElementById('period');
 const money = cents => new Intl.NumberFormat('en-US', {style:'currency',currency:'USD'}).format(cents / 100);
 const signed = cents => (cents > 0 ? '+' : cents < 0 ? '−' : '') + money(Math.abs(cents));
@@ -29,6 +30,12 @@ function comparisonContent(year) {
   }
   content += `</tbody><tfoot><tr><th scope="row">Total net expense</th>${prior ? `<td data-label="${year - 1}">${money(prior.net_expense_cents)}</td>` : ''}<td data-label="${year}">${money(current.net_expense_cents)}</td>${prior ? `<td data-label="Total change">${signed(current.net_expense_cents - prior.net_expense_cents)}</td>` : ''}</tr></tfoot></table></div>`;
   content += `<p class="meta">Credits subtract from expense. Account codes are shown because their historical use needs confirmation.</p>`;
+  const staffing = staffWageData.staffing[year];
+  content += '<h3 class="staff-cost-heading">Staffing and cost reference</h3><div class="table-wrap"><table><thead><tr><th scope="col">Staffing measure</th><th scope="col">Count</th><th scope="col">Insurance expense ÷ count</th></tr></thead><tbody>';
+  staffing.forEach(row => {content += `<tr><th scope="row">${row.basis}</th><td data-label="Count">${row.count}</td><td data-label="Insurance expense ÷ count">${money(current.net_expense_cents / row.count)}</td></tr>`;});
+  content += '</tbody></table></div><p class="meta">This ratio uses the selected expense period. It is not cost per insured person. The staffing count is an annual budget reference, not average enrollment.</p>';
+  if (year === 2024) content += '<p class="meta">The two 2024 staffing sources disagree. Neither is substituted for the other.</p>';
+  content += `<p><strong>Full FY${year} recorded wages:</strong> ${money(staffWageData.wages[year])}, including overtime and excluding benefits. <a href="#source-staffing">Sources and definitions</a></p>`;
   return content;
 }
 function updateYears() {
@@ -51,3 +58,33 @@ document.querySelectorAll('.year-accordion').forEach(item => item.addEventListen
 }));
 periodControl.addEventListener('change', updateYears);
 updateYears();
+
+const trendControl = document.getElementById('trend-period');
+function renderTrends() {
+  const recent = trendControl.value === 'recent';
+  const years = Array.from({length:recent ? 3 : 17}, (_,i)=>(recent ? 2024 : 2008)+i);
+  const staffing = years.map(y=>staffWageData.staffing[y].find(r=>r.basis === (recent ? 'Budget schedule positions' : 'Budget-based FTE')).count);
+  const wages = years.map(y=>staffWageData.wages[y]);
+  const insurance = years.map(y=>historyData.fiscal[y].net_expense_cents);
+  const series = [
+    {label:recent?'Budget positions':'Budget-based FTE',values:staffing,color:'#496b91',dash:'7 4'},
+    {label:'Recorded wages',values:wages,color:'#8b5923',dash:'3 3'},
+    {label:'Health insurance',values:insurance,color:'#24613e',dash:''}
+  ];
+  const host=document.getElementById('trend-chart');
+  const width=Math.max(300,Math.min(1050,host.clientWidth));const height=320,left=45,right=20,top=22,bottom=42;
+  const maximum=Math.ceil(Math.max(...series.flatMap(s=>s.values.map(v=>100*v/s.values[0])))/50)*50;
+  const x=i=>left+i*(width-left-right)/(years.length-1);
+  const y=v=>height-bottom-v*(height-top-bottom)/maximum;
+  let chart=`<svg viewBox="0 0 ${width} ${height}" role="img" aria-labelledby="trend-svg-title trend-svg-desc"><title id="trend-svg-title">Staffing, wages and insurance growth, ${years[0]}–${years.at(-1)}</title><desc id="trend-svg-desc">Indexed to 100 in ${years[0]}. Original figures are available in the table below. Staffing uses ${recent?'budget schedule positions':'budget-based full-time equivalents'}.</desc>`;
+  for(let tick=0;tick<=maximum;tick+=50){chart+=`<line x1="${left}" y1="${y(tick)}" x2="${width-right}" y2="${y(tick)}" stroke="#d5ddd4"/><text x="${left-8}" y="${y(tick)+5}" text-anchor="end">${tick}</text>`;}
+  years.forEach((year,i)=>{if(years.length<=5||i===0||i===years.length-1||i%(width<500?4:2)===0)chart+=`<text x="${x(i)}" y="${height-14}" text-anchor="middle">${year}</text>`;});
+  for(const s of series){const points=s.values.map((v,i)=>`${x(i)},${y(100*v/s.values[0])}`).join(' ');chart+=`<polyline points="${points}" fill="none" stroke="${s.color}" stroke-width="3" stroke-dasharray="${s.dash}"/>`;s.values.forEach((v,i)=>{chart+=`<circle cx="${x(i)}" cy="${y(100*v/s.values[0])}" r="3.5" fill="${s.color}"><title>${s.label}, ${years[i]}: ${s===series[0]?v:money(v)}; index ${(100*v/s.values[0]).toFixed(1)}</title></circle>`;});}
+  chart+='</svg><ul class="trend-legend">'+series.map(s=>`<li><span style="border-color:${s.color};border-top-style:${s.dash?'dashed':'solid'}"></span>${s.label}</li>`).join('')+'</ul>';
+  host.innerHTML=chart;
+  document.getElementById('trend-table').innerHTML='<table><caption>Full fiscal years · nominal recorded expenses</caption><thead><tr><th scope="col">Year</th><th scope="col">'+series[0].label+'</th><th scope="col">Wages</th><th scope="col">Health insurance</th></tr></thead><tbody>'+years.map((v,i)=>`<tr><th scope="row">${v}</th><td data-label="${series[0].label}">${staffing[i]}</td><td data-label="Recorded wages">${money(wages[i])}</td><td data-label="Health insurance">${money(insurance[i])}</td></tr>`).join('')+'</tbody></table>';
+}
+trendControl.addEventListener('change',renderTrends);
+let trendWidth=0;
+new ResizeObserver(entries=>{const w=Math.round(entries[0].contentRect.width);if(w!==trendWidth){trendWidth=w;renderTrends();}}).observe(document.getElementById('trend-chart'));
+renderTrends();
