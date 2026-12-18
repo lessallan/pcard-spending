@@ -1,0 +1,65 @@
+[
+  {
+    "city": "Panama City",
+    "fy": 2024,
+    "population": 37224,
+    "gfExpenditures": 64203101,
+    "gfRevenue": 61020562,
+    "gfPublicSafetyCurrent": 29648976,
+    "src": "https://flauditor.gov/pages/mun_efile%20rpts/2024%20panama%20city.pdf#page=157"
+  },
+  {
+    "city": "New Smyrna Beach",
+    "fy": 2024,
+    "population": 33045,
+    "gfExpenditures": 41575069,
+    "gfRevenue": 50535903,
+    "gfPublicSafetyCurrent": 17655165,
+    "src": "https://flauditor.gov/pages/mun_efile%20rpts/2024%20new%20smyrna%20beach.pdf#page=108"
+  },
+  {
+    "city": "Oviedo",
+    "fy": 2024,
+    "population": 41418,
+    "gfExpenditures": 37447801,
+    "gfRevenue": 39965831,
+    "gfPublicSafetyCurrent": 20024853,
+    "src": "https://flauditor.gov/pages/mun_efile%20rpts/2024%20oviedo.pdf#page=109"
+  },
+  {
+    "city": "DeLand",
+    "fy": 2024,
+    "population": 45461,
+    "gfExpenditures": 38594571,
+    "gfRevenue": 43753558,
+    "gfPublicSafetyCurrent": 20908349,
+    "src": "https://flauditor.gov/pages/mun_efile%20rpts/2024%20deland.pdf#page=41"
+  },
+  {
+    "city": "Lynn Haven",
+    "fy": 2024,
+    "population": 21996,
+    "gfExpenditures": 23498323,
+    "gfRevenue": 24627878,
+    "gfPublicSafetyCurrent": 7348251,
+    "src": "https://flauditor.gov/pages/mun_efile%20rpts/2024%20lynn%20haven.pdf#page=57"
+  },
+  {
+    "city": "Fort Walton Beach",
+    "fy": 2024,
+    "population": 21193,
+    "gfExpenditures": 35121767,
+    "gfRevenue": 31077595,
+    "gfPublicSafetyCurrent": 14869542,
+    "src": "https://flauditor.gov/pages/mun_efile%20rpts/2024%20fort%20walton%20beach.pdf#page=97"
+  },
+  {
+    "city": "Pensacola",
+    "fy": 2024,
+    "population": 53835,
+    "gfExpenditures": 64587831,
+    "gfRevenue": 61945674,
+    "gfPublicSafetyCurrent": 41659319,
+    "src": "https://flauditor.gov/pages/mun_efile%20rpts/2024%20pensacola.pdf#page=181"
+  }
+]

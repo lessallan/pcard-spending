@@ -9,6 +9,7 @@ ap.add_argument('--local',required=True,type=Path)
 ap.add_argument('--regional',type=Path)
 ap.add_argument('--staffing',type=Path)
 ap.add_argument('--extras',type=Path)
+ap.add_argument('--audited-gf',type=Path)
 ap.add_argument('--template',required=True,type=Path)
 ap.add_argument('--docs',required=True,type=Path)
 args=ap.parse_args()
@@ -47,6 +48,11 @@ if args.staffing and args.staffing.is_file():
       assert all(x.get('label') and type(x.get('count')) in (int,float) and (not x.get('src') or urlparse(x['src']).scheme=='https') for x in (r.get(name) or [])),r
   payload['staffing']=staffing
 if args.extras and args.extras.is_file():payload['extras']=rows(args.extras)
+if args.audited_gf:
+  audited=rows(args.audited_gf)
+  for r in audited:
+    assert r['fy']==2024 and r['population']>0 and r['gfExpenditures']>0 and urlparse(r['src']).scheme=='https',r
+  payload['auditedGf']=audited
 # Escape script-breaking characters even though every input source is separately vetted.
 txt=json.dumps(payload,ensure_ascii=False,allow_nan=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')
 root=args.docs/'public-safety'

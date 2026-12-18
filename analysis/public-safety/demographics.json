@@ -1,0 +1,722 @@
+[
+  {
+    "city": "Callaway",
+    "population": 14369,
+    "placeGeoid": "1209725",
+    "meanHouseholdIncome": 81529,
+    "medianHouseholdIncome": 65609,
+    "medianMoe": 8253,
+    "aggregateHouseholdIncome": 447267100,
+    "households": 5486,
+    "populationByYear": {
+      "2020": 12986,
+      "2021": 13140,
+      "2022": 13480,
+      "2023": 13838,
+      "2024": 14189,
+      "2025": 14369
+    }
+  },
+  {
+    "city": "Cooper City",
+    "population": 35030,
+    "placeGeoid": "1214125",
+    "meanHouseholdIncome": 164517,
+    "medianHouseholdIncome": 132319,
+    "medianMoe": 10001,
+    "aggregateHouseholdIncome": 1826637100,
+    "households": 11103,
+    "populationByYear": {
+      "2020": 34321,
+      "2021": 34040,
+      "2022": 34423,
+      "2023": 34950,
+      "2024": 35085,
+      "2025": 35030
+    }
+  },
+  {
+    "city": "Crestview",
+    "population": 31193,
+    "placeGeoid": "1215475",
+    "meanHouseholdIncome": 79603,
+    "medianHouseholdIncome": 65480,
+    "medianMoe": 5238,
+    "aggregateHouseholdIncome": 867115700,
+    "households": 10893,
+    "populationByYear": {
+      "2020": 27516,
+      "2021": 27814,
+      "2022": 28311,
+      "2023": 29423,
+      "2024": 30625,
+      "2025": 31193
+    }
+  },
+  {
+    "city": "Dania Beach",
+    "population": 32791,
+    "placeGeoid": "1216335",
+    "meanHouseholdIncome": 80941,
+    "medianHouseholdIncome": 52748,
+    "medianMoe": 5866,
+    "aggregateHouseholdIncome": 1084771600,
+    "households": 13402,
+    "populationByYear": {
+      "2020": 31736,
+      "2021": 31533,
+      "2022": 31971,
+      "2023": 32522,
+      "2024": 32686,
+      "2025": 32791
+    }
+  },
+  {
+    "city": "DeLand",
+    "population": 46346,
+    "placeGeoid": "1216875",
+    "meanHouseholdIncome": 92764,
+    "medianHouseholdIncome": 71863,
+    "medianMoe": 5140,
+    "aggregateHouseholdIncome": 1456678700,
+    "households": 15703,
+    "populationByYear": {
+      "2020": 38211,
+      "2021": 39541,
+      "2022": 41386,
+      "2023": 43155,
+      "2024": 45461,
+      "2025": 46346
+    }
+  },
+  {
+    "city": "Destin",
+    "population": 14046,
+    "placeGeoid": "1217325",
+    "meanHouseholdIncome": 135579,
+    "medianHouseholdIncome": 89011,
+    "medianMoe": 8065,
+    "aggregateHouseholdIncome": 843436700,
+    "households": 6221,
+    "populationByYear": {
+      "2020": 14043,
+      "2021": 14119,
+      "2022": 14273,
+      "2023": 14383,
+      "2024": 14065,
+      "2025": 14046
+    }
+  },
+  {
+    "city": "Dunedin",
+    "population": 35227,
+    "placeGeoid": "1218575",
+    "meanHouseholdIncome": 96480,
+    "medianHouseholdIncome": 74477,
+    "medianMoe": 6071,
+    "aggregateHouseholdIncome": 1678554200,
+    "households": 17398,
+    "populationByYear": {
+      "2020": 36136,
+      "2021": 36128,
+      "2022": 36224,
+      "2023": 36142,
+      "2024": 35791,
+      "2025": 35227
+    }
+  },
+  {
+    "city": "Edgewater",
+    "population": 24795,
+    "placeGeoid": "1219825",
+    "meanHouseholdIncome": 77299,
+    "medianHouseholdIncome": 60977,
+    "medianMoe": 4546,
+    "aggregateHouseholdIncome": 840547500,
+    "households": 10874,
+    "populationByYear": {
+      "2020": 23141,
+      "2021": 23286,
+      "2022": 23544,
+      "2023": 23691,
+      "2024": 24209,
+      "2025": 24795
+    }
+  },
+  {
+    "city": "Fort Walton Beach",
+    "population": 21097,
+    "placeGeoid": "1224475",
+    "meanHouseholdIncome": 89319,
+    "medianHouseholdIncome": 68538,
+    "medianMoe": 5185,
+    "aggregateHouseholdIncome": 787522400,
+    "households": 8817,
+    "populationByYear": {
+      "2020": 20947,
+      "2021": 20967,
+      "2022": 21104,
+      "2023": 21096,
+      "2024": 21193,
+      "2025": 21097
+    }
+  },
+  {
+    "city": "Greenacres",
+    "population": 44736,
+    "placeGeoid": "1227322",
+    "meanHouseholdIncome": 99555,
+    "medianHouseholdIncome": 70491,
+    "medianMoe": 5481,
+    "aggregateHouseholdIncome": 1518119700,
+    "households": 15249,
+    "populationByYear": {
+      "2020": 44002,
+      "2021": 43806,
+      "2022": 44206,
+      "2023": 44864,
+      "2024": 44944,
+      "2025": 44736
+    }
+  },
+  {
+    "city": "Haines City",
+    "population": 45973,
+    "placeGeoid": "1228400",
+    "meanHouseholdIncome": 84350,
+    "medianHouseholdIncome": 65975,
+    "medianMoe": 3265,
+    "aggregateHouseholdIncome": 970954400,
+    "households": 11511,
+    "populationByYear": {
+      "2020": 27873,
+      "2021": 29830,
+      "2022": 33636,
+      "2023": 37426,
+      "2024": 41809,
+      "2025": 45973
+    }
+  },
+  {
+    "city": "Hallandale Beach",
+    "population": 42698,
+    "placeGeoid": "1228452",
+    "meanHouseholdIncome": 78556,
+    "medianHouseholdIncome": 52340,
+    "medianMoe": 5741,
+    "aggregateHouseholdIncome": 1547946800,
+    "households": 19705,
+    "populationByYear": {
+      "2020": 41131,
+      "2021": 41123,
+      "2022": 41632,
+      "2023": 42380,
+      "2024": 42610,
+      "2025": 42698
+    }
+  },
+  {
+    "city": "Leesburg",
+    "population": 38905,
+    "placeGeoid": "1239875",
+    "meanHouseholdIncome": 69965,
+    "medianHouseholdIncome": 52880,
+    "medianMoe": 5725,
+    "aggregateHouseholdIncome": 897857300,
+    "households": 12833,
+    "populationByYear": {
+      "2020": 27147,
+      "2021": 27963,
+      "2022": 29280,
+      "2023": 31906,
+      "2024": 37726,
+      "2025": 38905
+    }
+  },
+  {
+    "city": "Lynn Haven",
+    "population": 22479,
+    "placeGeoid": "1241825",
+    "meanHouseholdIncome": 100171,
+    "medianHouseholdIncome": 80973,
+    "medianMoe": 4403,
+    "aggregateHouseholdIncome": 827709400,
+    "households": 8263,
+    "populationByYear": {
+      "2020": 18658,
+      "2021": 19060,
+      "2022": 20137,
+      "2023": 20728,
+      "2024": 21996,
+      "2025": 22479
+    }
+  },
+  {
+    "city": "Mexico Beach",
+    "population": 1275,
+    "placeGeoid": "1244300",
+    "meanHouseholdIncome": 100654,
+    "medianHouseholdIncome": 63864,
+    "medianMoe": 15328,
+    "aggregateHouseholdIncome": 63613300,
+    "households": 632,
+    "populationByYear": {
+      "2020": 919,
+      "2021": 978,
+      "2022": 1059,
+      "2023": 1136,
+      "2024": 1212,
+      "2025": 1275
+    }
+  },
+  {
+    "city": "New Smyrna Beach",
+    "population": 33182,
+    "placeGeoid": "1248625",
+    "meanHouseholdIncome": 112285,
+    "medianHouseholdIncome": 83865,
+    "medianMoe": 5575,
+    "aggregateHouseholdIncome": 1801161200,
+    "households": 16041,
+    "populationByYear": {
+      "2020": 30456,
+      "2021": 31196,
+      "2022": 32234,
+      "2023": 32802,
+      "2024": 33045,
+      "2025": 33182
+    }
+  },
+  {
+    "city": "Niceville",
+    "population": 17948,
+    "placeGeoid": "1248750",
+    "meanHouseholdIncome": 122007,
+    "medianHouseholdIncome": 102409,
+    "medianMoe": 8992,
+    "aggregateHouseholdIncome": 750950800,
+    "households": 6155,
+    "populationByYear": {
+      "2020": 15857,
+      "2021": 16053,
+      "2022": 16316,
+      "2023": 16632,
+      "2024": 17879,
+      "2025": 17948
+    }
+  },
+  {
+    "city": "North Lauderdale",
+    "population": 45733,
+    "placeGeoid": "1249425",
+    "meanHouseholdIncome": 75673,
+    "medianHouseholdIncome": 63326,
+    "medianMoe": 6719,
+    "aggregateHouseholdIncome": 1183754400,
+    "households": 15643,
+    "populationByYear": {
+      "2020": 44758,
+      "2021": 44386,
+      "2022": 45005,
+      "2023": 45665,
+      "2024": 45820,
+      "2025": 45733
+    }
+  },
+  {
+    "city": "Oakland Park",
+    "population": 45332,
+    "placeGeoid": "1250575",
+    "meanHouseholdIncome": 98343,
+    "medianHouseholdIncome": 72708,
+    "medianMoe": 4246,
+    "aggregateHouseholdIncome": 1676251800,
+    "households": 17045,
+    "populationByYear": {
+      "2020": 44320,
+      "2021": 43953,
+      "2022": 44461,
+      "2023": 45160,
+      "2024": 45354,
+      "2025": 45332
+    }
+  },
+  {
+    "city": "Ocala",
+    "population": 71753,
+    "placeGeoid": "1250750",
+    "meanHouseholdIncome": 77266,
+    "medianHouseholdIncome": 56376,
+    "medianMoe": 3924,
+    "aggregateHouseholdIncome": 2097939400,
+    "households": 27152,
+    "populationByYear": {
+      "2020": 63867,
+      "2021": 64390,
+      "2022": 65672,
+      "2023": 68769,
+      "2024": 70077,
+      "2025": 71753
+    }
+  },
+  {
+    "city": "Ocoee",
+    "population": 51932,
+    "placeGeoid": "1251075",
+    "meanHouseholdIncome": 127010,
+    "medianHouseholdIncome": 98911,
+    "medianMoe": 8862,
+    "aggregateHouseholdIncome": 1979833600,
+    "households": 15588,
+    "populationByYear": {
+      "2020": 47505,
+      "2021": 47570,
+      "2022": 48652,
+      "2023": 50261,
+      "2024": 50819,
+      "2025": 51932
+    }
+  },
+  {
+    "city": "Ormond Beach",
+    "population": 44692,
+    "placeGeoid": "1253150",
+    "meanHouseholdIncome": 104649,
+    "medianHouseholdIncome": 69177,
+    "medianMoe": 4129,
+    "aggregateHouseholdIncome": 2055093000,
+    "households": 19638,
+    "populationByYear": {
+      "2020": 43125,
+      "2021": 43522,
+      "2022": 44138,
+      "2023": 44395,
+      "2024": 44442,
+      "2025": 44692
+    }
+  },
+  {
+    "city": "Oviedo",
+    "population": 41317,
+    "placeGeoid": "1253575",
+    "meanHouseholdIncome": 141352,
+    "medianHouseholdIncome": 117070,
+    "medianMoe": 8810,
+    "aggregateHouseholdIncome": 1915322600,
+    "households": 13550,
+    "populationByYear": {
+      "2020": 39974,
+      "2021": 39485,
+      "2022": 39708,
+      "2023": 41452,
+      "2024": 41418,
+      "2025": 41317
+    }
+  },
+  {
+    "city": "Panama City",
+    "population": 37806,
+    "placeGeoid": "1254700",
+    "meanHouseholdIncome": 89311,
+    "medianHouseholdIncome": 62265,
+    "medianMoe": 3031,
+    "aggregateHouseholdIncome": 1354758100,
+    "households": 15169,
+    "populationByYear": {
+      "2020": 32882,
+      "2021": 34218,
+      "2022": 34991,
+      "2023": 36156,
+      "2024": 37224,
+      "2025": 37806
+    }
+  },
+  {
+    "city": "Panama City Beach",
+    "population": 20375,
+    "placeGeoid": "1254725",
+    "meanHouseholdIncome": 112821,
+    "medianHouseholdIncome": 80941,
+    "medianMoe": 2656,
+    "aggregateHouseholdIncome": 983006700,
+    "households": 8713,
+    "populationByYear": {
+      "2020": 17986,
+      "2021": 18331,
+      "2022": 19099,
+      "2023": 19570,
+      "2024": 19979,
+      "2025": 20375
+    }
+  },
+  {
+    "city": "Parker",
+    "population": 4832,
+    "placeGeoid": "1255075",
+    "meanHouseholdIncome": 78215,
+    "medianHouseholdIncome": 69657,
+    "medianMoe": 14480,
+    "aggregateHouseholdIncome": 150408400,
+    "households": 1923,
+    "populationByYear": {
+      "2020": 3981,
+      "2021": 4507,
+      "2022": 4582,
+      "2023": 4684,
+      "2024": 4815,
+      "2025": 4832
+    }
+  },
+  {
+    "city": "Parkland",
+    "population": 39186,
+    "placeGeoid": "1255125",
+    "meanHouseholdIncome": 230099,
+    "medianHouseholdIncome": 198669,
+    "medianMoe": 13417,
+    "aggregateHouseholdIncome": 2562608200,
+    "households": 11137,
+    "populationByYear": {
+      "2020": 34910,
+      "2021": 35337,
+      "2022": 37206,
+      "2023": 38575,
+      "2024": 39171,
+      "2025": 39186
+    }
+  },
+  {
+    "city": "Pensacola",
+    "population": 53817,
+    "placeGeoid": "1255925",
+    "meanHouseholdIncome": 104146,
+    "medianHouseholdIncome": 74212,
+    "medianMoe": 2962,
+    "aggregateHouseholdIncome": 2614990300,
+    "households": 25109,
+    "populationByYear": {
+      "2020": 54566,
+      "2021": 54090,
+      "2022": 54133,
+      "2023": 54010,
+      "2024": 53835,
+      "2025": 53817
+    }
+  },
+  {
+    "city": "Plant City",
+    "population": 44118,
+    "placeGeoid": "1257550",
+    "meanHouseholdIncome": 86823,
+    "medianHouseholdIncome": 67439,
+    "medianMoe": 4985,
+    "aggregateHouseholdIncome": 1268653900,
+    "households": 14612,
+    "populationByYear": {
+      "2020": 39787,
+      "2021": 39817,
+      "2022": 40739,
+      "2023": 41133,
+      "2024": 42752,
+      "2025": 44118
+    }
+  },
+  {
+    "city": "Port Orange",
+    "population": 66395,
+    "placeGeoid": "1258575",
+    "meanHouseholdIncome": 91365,
+    "medianHouseholdIncome": 74426,
+    "medianMoe": 5723,
+    "aggregateHouseholdIncome": 2578872700,
+    "households": 28226,
+    "populationByYear": {
+      "2020": 62731,
+      "2021": 63352,
+      "2022": 64984,
+      "2023": 66128,
+      "2024": 66271,
+      "2025": 66395
+    }
+  },
+  {
+    "city": "Punta Gorda",
+    "population": 20383,
+    "placeGeoid": "1259200",
+    "meanHouseholdIncome": 112777,
+    "medianHouseholdIncome": 85779,
+    "medianMoe": 9907,
+    "aggregateHouseholdIncome": 1154276200,
+    "households": 10235,
+    "populationByYear": {
+      "2020": 19656,
+      "2021": 20112,
+      "2022": 20781,
+      "2023": 20409,
+      "2024": 20348,
+      "2025": 20383
+    }
+  },
+  {
+    "city": "Riviera Beach",
+    "population": 39357,
+    "placeGeoid": "1260975",
+    "meanHouseholdIncome": 94646,
+    "medianHouseholdIncome": 68060,
+    "medianMoe": 6975,
+    "aggregateHouseholdIncome": 1318130300,
+    "households": 13927,
+    "populationByYear": {
+      "2020": 37637,
+      "2021": 38189,
+      "2022": 38737,
+      "2023": 39405,
+      "2024": 39487,
+      "2025": 39357
+    }
+  },
+  {
+    "city": "Rockledge",
+    "population": 31343,
+    "placeGeoid": "1261500",
+    "meanHouseholdIncome": 102947,
+    "medianHouseholdIncome": 84255,
+    "medianMoe": 6855,
+    "aggregateHouseholdIncome": 1263680000,
+    "households": 12275,
+    "populationByYear": {
+      "2020": 27712,
+      "2021": 28362,
+      "2022": 28556,
+      "2023": 29558,
+      "2024": 31328,
+      "2025": 31343
+    }
+  },
+  {
+    "city": "Springfield",
+    "population": 8551,
+    "placeGeoid": "1268275",
+    "meanHouseholdIncome": 69333,
+    "medianHouseholdIncome": 54462,
+    "medianMoe": 12679,
+    "aggregateHouseholdIncome": 244189200,
+    "households": 3522,
+    "populationByYear": {
+      "2020": 8036,
+      "2021": 8071,
+      "2022": 8209,
+      "2023": 8365,
+      "2024": 8522,
+      "2025": 8551
+    }
+  },
+  {
+    "city": "St. Cloud",
+    "population": 74960,
+    "placeGeoid": "1262625",
+    "meanHouseholdIncome": 95578,
+    "medianHouseholdIncome": 83174,
+    "medianMoe": 5897,
+    "aggregateHouseholdIncome": 2022819100,
+    "households": 21164,
+    "populationByYear": {
+      "2020": 59565,
+      "2021": 62279,
+      "2022": 65466,
+      "2023": 68164,
+      "2024": 70885,
+      "2025": 74960
+    }
+  },
+  {
+    "city": "Tarpon Springs",
+    "population": 25602,
+    "placeGeoid": "1271150",
+    "meanHouseholdIncome": 122717,
+    "medianHouseholdIncome": 79529,
+    "medianMoe": 14855,
+    "aggregateHouseholdIncome": 1467689900,
+    "households": 11960,
+    "populationByYear": {
+      "2020": 25114,
+      "2021": 25584,
+      "2022": 25906,
+      "2023": 25941,
+      "2024": 25967,
+      "2025": 25602
+    }
+  },
+  {
+    "city": "Titusville",
+    "population": 49800,
+    "placeGeoid": "1271900",
+    "meanHouseholdIncome": 83090,
+    "medianHouseholdIncome": 66192,
+    "medianMoe": 5283,
+    "aggregateHouseholdIncome": 1625820700,
+    "households": 19567,
+    "populationByYear": {
+      "2020": 48838,
+      "2021": 48998,
+      "2022": 49456,
+      "2023": 49888,
+      "2024": 49776,
+      "2025": 49800
+    }
+  },
+  {
+    "city": "Venice",
+    "population": 30477,
+    "placeGeoid": "1273900",
+    "meanHouseholdIncome": 138402,
+    "medianHouseholdIncome": 76755,
+    "medianMoe": 6068,
+    "aggregateHouseholdIncome": 2079768800,
+    "households": 15027,
+    "populationByYear": {
+      "2020": 25604,
+      "2021": 26302,
+      "2022": 27398,
+      "2023": 28345,
+      "2024": 29866,
+      "2025": 30477
+    }
+  },
+  {
+    "city": "Winter Haven",
+    "population": 62313,
+    "placeGeoid": "1278275",
+    "meanHouseholdIncome": 78841,
+    "medianHouseholdIncome": 59648,
+    "medianMoe": 3654,
+    "aggregateHouseholdIncome": 1608033100,
+    "households": 20396,
+    "populationByYear": {
+      "2020": 50692,
+      "2021": 52854,
+      "2022": 55371,
+      "2023": 57679,
+      "2024": 60033,
+      "2025": 62313
+    }
+  },
+  {
+    "city": "Winter Park",
+    "population": 30444,
+    "placeGeoid": "1278300",
+    "meanHouseholdIncome": 189285,
+    "medianHouseholdIncome": 105724,
+    "medianMoe": 9629,
+    "aggregateHouseholdIncome": 2431558400,
+    "households": 12846,
+    "populationByYear": {
+      "2020": 30018,
+      "2021": 29812,
+      "2022": 30263,
+      "2023": 30580,
+      "2024": 30577,
+      "2025": 30444
+    }
+  }
+]
