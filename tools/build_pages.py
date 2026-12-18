@@ -5,6 +5,7 @@ import shutil
 import subprocess
 import argparse
 import sys
+from sync_site_header import output
 ROOT = Path(__file__).resolve().parents[1]
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--code-only', action='store_true', help='Rebuild explorer code while preserving all reviewed public data')
@@ -15,6 +16,8 @@ if not args.code_only and not (ROOT / 'app/data.json').is_file():
 OUT.mkdir(exist_ok=True)
 for name in ('index.html', 'style.css', 'app.js', 'assets.js', 'merchant-context.js', 'radar.js', 'penny-ping-logo.png', 'porchping-logo.svg'):
     shutil.copyfile(ROOT / 'app' / name, OUT / name)
+explorer = OUT / 'index.html'
+explorer.write_text(output(explorer.read_text(), 'review/index.html'))
 if args.code_only:
     subprocess.run([sys.executable, 'tools/check_budget_release.py'], cwd=ROOT, check=True)
     print('Built explorer code at /review/; budget pages and reviewed datasets preserved.')

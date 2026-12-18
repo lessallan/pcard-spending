@@ -3,6 +3,7 @@
 import argparse, json, collections
 from pathlib import Path
 from urllib.parse import urlparse
+from sync_site_header import output
 ap=argparse.ArgumentParser()
 ap.add_argument('--statewide',required=True,type=Path)
 ap.add_argument('--local',required=True,type=Path)
@@ -59,12 +60,5 @@ root=args.docs/'public-safety'
 root.mkdir(exist_ok=True,parents=True)
 template=args.template.read_text()
 assert template.count('__PENNYPING_DATA__')==1
-(root/'index.html').write_text(template.replace('__PENNYPING_DATA__',txt))
-home=args.docs/'index.html'
-if home.is_file():
-  original=home.read_text()
-  prior='<a href="./insurance/">Insurance analysis</a>'
-  link='<a href="./public-safety/">Public safety comparisons</a>'
-  assert original.count(prior)==1, 'homepage navigation changed; inspect before inserting the link'
-  if link not in original:home.write_text(original.replace(prior,prior+link,1))
+(root/'index.html').write_text(output(template.replace('__PENNYPING_DATA__',txt),'public-safety/index.html'))
 print(f'Built {root}/index.html: {len(all_cities)} distinct state cities and {len(local)} local rows. Latest common eligible FY: {latest}.')

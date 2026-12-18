@@ -51,3 +51,14 @@ Validate with `node tools/check_travel_research.cjs`, `python3 tools/test_public
 ### Leadership purchases paid by others
 
 The build derives `docs/leadership-associations.json` from the approved purchase-note extractor, matching selected leaders while checking name ambiguity against the source roster. Profiles combine their card purchases with explicit note matches, retain the recorded payer and supporting note, and deduplicate transaction IDs. A mention and an explicit “for / on behalf of” statement use separate labels. Totals show full associated charges, including credits; shared charges are not an inferred personal allocation. Run `node tools/check_leadership_associations.cjs` after building.
+
+### Shared PennyPing navigation
+
+The common header markup is in `analysis/site/pennyping-header.html` and its
+styles are in `docs/pennyping-header.css`. For header changes and new public
+pages, run `python3 tools/sync_site_header.py`, then
+`python3 tools/sync_site_header.py --check`. The explorer and public-safety
+generators also stamp this same shell. Page-level navigation and report controls
+belong after the common header. Direct evidence viewers (`previews/`), the
+standalone historical public-safety prototype, and redirect-only documents
+intentionally do not get the site shell.
