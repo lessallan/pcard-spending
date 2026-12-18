@@ -40,6 +40,9 @@
 !/docs/budget/
 /docs/budget/*
 !/docs/budget/index.html
+!/docs/merchant-fees/
+/docs/merchant-fees/*
+!/docs/merchant-fees/index.html
 !/docs/style.css
 !/docs/app.js
 !/docs/spending-blaze-logo.png

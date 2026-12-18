@@ -2,6 +2,7 @@
 from pathlib import Path
 from html.parser import HTMLParser
 from urllib.parse import urlsplit, unquote
+from sync_site_header import output
 import json
 import re
 
@@ -25,7 +26,8 @@ def check_page(path, anchors=True):
     for value in page.links + page.assets:
         url = urlsplit(value)
         if url.scheme or url.netloc: continue
-        target = (path.parent / unquote(url.path)).resolve() if url.path else path
+        base = DOCS if url.path.startswith("/") else path.parent
+        target = (base / unquote(url.path.lstrip("/"))).resolve() if url.path else path
         if target.is_dir(): target /= 'index.html'
         assert target.is_relative_to(DOCS.resolve()), f'Escaping public root: {value}'
         assert target.is_file(), f'Missing local target: {path}: {value}'
@@ -41,7 +43,7 @@ def check_page(path, anchors=True):
 def amount(text):
     return int(re.sub(r'[^0-9-]', '', text.replace('−', '-')))
 
-for relative in ('index.html','budget/index.html'):
+for relative in ('index.html','budget/index.html','merchant-fees/index.html'):
     check_page(DOCS / relative)
 check_page(DOCS / 'review/index.html', anchors=False)
 home = (DOCS / 'index.html').read_text()
@@ -71,6 +73,8 @@ assert all(t['comments'] == [] and t['flags'] == [] for t in public['transaction
 for fy, expected in [('FY25',228954946),('FY26',246143299)]:
     assert sum(t['amount'] for t in public['transactions'] if t['fy']==fy) == expected
 for name in ('index.html','style.css','app.js','assets.js','merchant-context.js','radar.js'):
-    assert (ROOT/'app'/name).read_bytes() == (DOCS/'review'/name).read_bytes(), f'Stale explorer code: {name}'
+    source = ROOT/'app'/name
+    expected = output(source.read_text(), 'review/index.html').encode() if name == 'index.html' else source.read_bytes()
+    assert expected == (DOCS/'review'/name).read_bytes(), f'Stale explorer code: {name}'
 assert (DOCS/'CNAME').read_text().strip() == 'pennyping.app'
 print('PASS: budget/explorer local links, assets, 19 fund totals, funding groups, 16,793 public records, accounting totals, raw-history exclusion, source/build parity and domain.')
