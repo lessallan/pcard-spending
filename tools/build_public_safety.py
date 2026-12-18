@@ -6,6 +6,8 @@ from urllib.parse import urlparse
 ap=argparse.ArgumentParser()
 ap.add_argument('--statewide',required=True,type=Path)
 ap.add_argument('--local',required=True,type=Path)
+ap.add_argument('--regional',type=Path)
+ap.add_argument('--staffing',type=Path)
 ap.add_argument('--extras',type=Path)
 ap.add_argument('--template',required=True,type=Path)
 ap.add_argument('--docs',required=True,type=Path)
@@ -14,9 +16,9 @@ def rows(path):
   data=json.loads(path.read_text())
   assert isinstance(data,list)
   return data
-def require_numbers(data):
+def require_numbers(data,regional=False):
   for r in data:
-    assert isinstance(r['city'],str) and 15000<=r['pop']<=80000 and 2020<=r['fy']<=2027, r
+    assert isinstance(r['city'],str) and (regional or 15000<=r['pop']<=80000) and 2020<=r['fy']<=2027, r
     assert urlparse(r['src']).scheme=='https', r
     for k in ('tax','pd','fd','ems','ass','pp','fp','jp','ph','fh','pw','fw','pi','fi'):
       assert r.get(k) is None or type(r[k]) in (int,float), (r['city'],r['fy'],k)
@@ -32,6 +34,18 @@ all_cities={r['city'] for r in state}
 complete=[y for y,cities in per_year.items() if cities==all_cities]
 latest=max(complete or list(per_year),default=None)
 payload={'statewide':state,'local':local,'latestCommonYear':latest}
+if args.regional and args.regional.is_file():
+  regional=rows(args.regional)
+  require_numbers(regional,regional=True)
+  assert len({(r['city'],r['fy']) for r in regional})==len(regional)
+  payload['regional']=regional
+if args.staffing and args.staffing.is_file():
+  staffing=rows(args.staffing)
+  for r in staffing:
+    assert r.get('city') and r.get('basis') and (not r.get('src') or urlparse(r['src']).scheme=='https'),r
+    for name in ('police','fire'):
+      assert all(x.get('label') and type(x.get('count')) in (int,float) and (not x.get('src') or urlparse(x['src']).scheme=='https') for x in (r.get(name) or [])),r
+  payload['staffing']=staffing
 if args.extras and args.extras.is_file():payload['extras']=rows(args.extras)
 # Escape script-breaking characters even though every input source is separately vetted.
 txt=json.dumps(payload,ensure_ascii=False,allow_nan=False,separators=(',',':')).replace('<','\\u003c').replace('>','\\u003e').replace('&','\\u0026')

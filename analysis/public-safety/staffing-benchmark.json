@@ -1,0 +1,1556 @@
+[
+  {
+    "city": "Callaway",
+    "pop": 14369,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 19,
+        "label": "sworn Bay County Sheriff deputies assigned (not city payroll)",
+        "year": "FY2025 ACFR",
+        "src": "https://cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_06092026-408#page=113"
+      }
+    ],
+    "fire": [
+      {
+        "count": 20,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 20,
+        "label": "full-time certified firefighters",
+        "year": "FY2025 ACFR",
+        "src": "https://cityofcallaway.com/AgendaCenter/ViewFile/Agenda/_06092026-408#page=113"
+      }
+    ],
+    "notes": "Police contracted to Bay County Sheriff.",
+    "fireAgency": "Callaway Fire Department",
+    "src": "https://www.cityofcallaway.com/311/Law-Enforcement",
+    "fireNerisId": "FD12005253"
+  },
+  {
+    "city": "Cooper City",
+    "pop": 35030,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 78,
+        "label": "Broward Sheriff district budgeted police FTE (60 sworn, 18 non-sworn), not city payroll",
+        "year": "FY2026 BSO adopted",
+        "src": "https://www.sheriff.org/media/n3sjxvqg/fy-2025-26-adopted-book.pdf#page=151"
+      }
+    ],
+    "fire": [
+      {
+        "count": 55,
+        "label": "Broward Sheriff fire/EMS budgeted district FTE (54 sworn, 1 nonsworn); not municipal employees",
+        "year": "FY2026 adopted BSO budget",
+        "src": "https://www.sheriff.org/media/n3sjxvqg/fy-2025-26-adopted-book.pdf#page=152"
+      }
+    ],
+    "notes": "Police and fire contracted to Broward Sheriff; no countywide staffing counts used.",
+    "src": "https://www.sheriff.org/cooper-city/"
+  },
+  {
+    "city": "Crestview",
+    "pop": 31193,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 74,
+        "label": "total full-time employees: 46 sworn, 28 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 49,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 49,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 16,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Crestview Fire Department",
+    "fireNerisId": "FD12091929"
+  },
+  {
+    "city": "Dania Beach",
+    "pop": 32791,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [],
+    "fire": [
+      {
+        "count": 77,
+        "label": "Broward Sheriff fire/EMS budgeted district FTE (75 sworn, 2 nonsworn); not municipal employees",
+        "year": "FY2026 adopted BSO budget",
+        "src": "https://www.sheriff.org/media/n3sjxvqg/fy-2025-26-adopted-book.pdf#page=152"
+      }
+    ],
+    "notes": "Police and fire contracted to Broward Sheriff; no countywide staffing counts used. City-specific police headcount not verified.",
+    "src": "https://www.sheriff.org/le/bso-district-offices"
+  },
+  {
+    "city": "DeLand",
+    "pop": 46346,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 88,
+        "label": "total full-time employees: 71 sworn, 17 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 68,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 61,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "part-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "DeLand Fire Department",
+    "fireNerisId": "FD12127062"
+  },
+  {
+    "city": "Destin",
+    "pop": 14046,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 12,
+        "label": "uniformed sheriff contract positions described by City",
+        "year": "Undated city page",
+        "src": "https://www.cityofdestin.com/437/Okaloosa-County-Sheriffs-Office"
+      },
+      {
+        "count": 21,
+        "label": "sworn contracted deputies, sheriff’s broader historical count",
+        "year": "2023 sheriff annual report",
+        "src": "https://www.sheriff-okaloosa.org/wp-content/pdfs/reports-budget/Annual-Report/OCSO-2023-Annual-Report-Final.pdf#page=22"
+      }
+    ],
+    "fire": [
+      {
+        "count": 50,
+        "label": "district-wide full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 11,
+        "label": "district-wide full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "Okaloosa County Sheriff provides contract policing. Fire count covers the separate Destin Fire Control District, not City employees and not a city-only count.",
+    "fireAgency": "Destin Fire Control District",
+    "src": "https://www.cityofdestin.com/437/Okaloosa-County-Sheriffs-Office",
+    "fireNerisId": "FD12091405"
+  },
+  {
+    "city": "Dunedin",
+    "pop": 35227,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 34,
+        "label": "sworn Pinellas Sheriff positions in city contract; 30.6 support positions separately",
+        "year": "FY2026 tentative budget contract schedule",
+        "src": "https://www.dunedin.gov/files/assets/city/v/1/finance/documents/budget/2026-budget-docs/fy-2026-tentative-budget-pdf-version.pdf#page=161"
+      }
+    ],
+    "fire": [
+      {
+        "count": 61,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "Pinellas County Sheriff provides contract policing.",
+    "fireAgency": "Dunedin Fire Department",
+    "src": "https://www.dunedin.gov/Your-Government/Learn-and-Engage/Dunedin-insights/City-Information-Resources/Understanding-Your-Property-Taxes-Investing-in-Dunedin%E2%80%99s-Quality-of-Life",
+    "fireNerisId": "FD12103010"
+  },
+  {
+    "city": "Edgewater",
+    "pop": 24795,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 38,
+        "label": "total full-time employees: 32 sworn, 6 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 32,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 39,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "part-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "volunteer firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 3,
+        "label": "volunteer civilian support (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Edgewater Department of Fire and Rescue Services",
+    "fireNerisId": "FD12127502"
+  },
+  {
+    "city": "Fort Walton Beach",
+    "pop": 21097,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 69,
+        "label": "total full-time employees: 50 sworn, 19 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 49,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 75.32,
+        "label": "police FTE by city function",
+        "year": "FY2025 ACFR",
+        "src": "https://www.fwb.org/Archive/ViewFile/Item/148#page=135"
+      },
+      {
+        "count": 56,
+        "label": "sworn as reported by city; separate from FDLE count",
+        "year": "FY2025 ACFR",
+        "src": "https://www.fwb.org/Archive/ViewFile/Item/148#page=143"
+      }
+    ],
+    "fire": [
+      {
+        "count": 37,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 43.25,
+        "label": "fire FTE by city function",
+        "year": "FY2025 ACFR",
+        "src": "https://www.fwb.org/Archive/ViewFile/Item/148#page=135"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Fort Walton Beach Fire Department",
+    "fireNerisId": "FD12091112"
+  },
+  {
+    "city": "Greenacres",
+    "pop": 44736,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 55,
+        "label": "Palm Beach Sheriff district staff: 50 sworn and 5 civilian; not city payroll",
+        "year": "Sheriff District 16 profile",
+        "src": "https://www.pbso.org/our-communities/north-regional-bureau/d16"
+      }
+    ],
+    "fire": [
+      {
+        "count": 40,
+        "label": "career firefighters (USFA registry)",
+        "year": "June 2026 registry edition; entry may be older",
+        "src": "https://apps.usfa.fema.gov/registry/api/download/national"
+      }
+    ],
+    "notes": "Palm Beach County Sheriff provides contract policing.",
+    "fireAgency": "Greenacres Fire Rescue",
+    "src": "https://www.greenacresfl.gov/DocumentCenter/View/3509/Fiscal-Year-2027-Adopted-Budget-"
+  },
+  {
+    "city": "Haines City",
+    "pop": 45973,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 70,
+        "label": "total full-time employees: 56 sworn, 14 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 59,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 29,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Haines City Fire Department",
+    "fireNerisId": "FD12105507"
+  },
+  {
+    "city": "Hallandale Beach",
+    "pop": 42698,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 130,
+        "label": "total full-time employees: 92 sworn, 38 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 99,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 73,
+        "label": "Broward Sheriff fire/EMS budgeted district FTE (72 sworn, 1 nonsworn); not municipal employees",
+        "year": "FY2026 adopted BSO budget",
+        "src": "https://www.sheriff.org/media/n3sjxvqg/fy-2025-26-adopted-book.pdf#page=152"
+      }
+    ],
+    "notes": "Municipal police; fire/rescue contracted to Broward Sheriff.",
+    "src": "https://www.sheriff.org/fr/"
+  },
+  {
+    "city": "Leesburg",
+    "pop": 38905,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 96,
+        "label": "total full-time employees: 62 sworn, 34 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 64,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 55,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Leesburg Fire Department",
+    "fireNerisId": "FD12069987"
+  },
+  {
+    "city": "Lynn Haven",
+    "pop": 22479,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 37,
+        "label": "total full-time employees: 27 sworn, 10 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 33,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 48,
+        "label": "total budgeted police FTE",
+        "year": "FY2025 midyear",
+        "src": "https://www.cityoflynnhaven.gov/DocumentCenter/View/4110/FY-2025-MID-YEAR-BUDGET-Approved-04-21-25#page=23"
+      }
+    ],
+    "fire": [
+      {
+        "count": 27,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 29,
+        "label": "total budgeted fire FTE",
+        "year": "FY2025 midyear",
+        "src": "https://www.cityoflynnhaven.gov/DocumentCenter/View/4110/FY-2025-MID-YEAR-BUDGET-Approved-04-21-25#page=23"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Lynn Haven Fire & Emergency Services",
+    "fireNerisId": "FD12005957"
+  },
+  {
+    "city": "Mexico Beach",
+    "pop": 1275,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 8,
+        "label": "Bay County Sheriff contract: seven deputies and one lieutenant, not filled city positions",
+        "year": "FY2026 approved contract",
+        "src": "https://mexicobeachfl.gov/uploads/2025/07/August-12-2025-City-Council-Minutes.pdf#page=2"
+      }
+    ],
+    "fire": [
+      {
+        "count": 10,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 10,
+        "label": "volunteer firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "volunteer civilian support (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "Bay County Sheriff provides policing from a dedicated local office.",
+    "fireAgency": "Mexico Beach Fire Rescue",
+    "src": "https://mexicobeachfl.gov/residents/public-safety/",
+    "fireNerisId": "FD12005839"
+  },
+  {
+    "city": "New Smyrna Beach",
+    "pop": 33182,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 80,
+        "label": "total full-time employees: 60 sworn, 20 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 55,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 56,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 4,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "New Smyrna Beach Fire Department",
+    "fireNerisId": "FD12127172"
+  },
+  {
+    "city": "Niceville",
+    "pop": 17948,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 36,
+        "label": "total full-time employees: 27 sworn, 9 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 32,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 42,
+        "label": "police FTE by city function; not sworn-only",
+        "year": "FY2025 ACFR",
+        "src": "https://www.flauditor.gov/Pages/mun_efile%20rpts/2025%20niceville.pdf#page=114"
+      }
+    ],
+    "fire": [
+      {
+        "count": 21,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "volunteer firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "volunteer civilian support (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 21,
+        "label": "fire FTE by city function; not career headcount",
+        "year": "FY2025 ACFR",
+        "src": "https://www.flauditor.gov/Pages/mun_efile%20rpts/2025%20niceville.pdf#page=114"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Niceville Fire Department",
+    "fireNerisId": "FD12091707"
+  },
+  {
+    "city": "North Lauderdale",
+    "pop": 45733,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 73,
+        "label": "Broward Sheriff district budgeted police FTE (66 sworn, 7 non-sworn), not city payroll",
+        "year": "FY2026 BSO adopted",
+        "src": "https://www.sheriff.org/media/n3sjxvqg/fy-2025-26-adopted-book.pdf#page=151"
+      }
+    ],
+    "fire": [
+      {
+        "count": 46,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 3,
+        "label": "part-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "Broward Sheriff provides policing.",
+    "fireAgency": "North Lauderdale Fire Rescue",
+    "src": "https://www.sheriff.org/north-lauderdale/",
+    "fireNerisId": "FD12011348"
+  },
+  {
+    "city": "Oakland Park",
+    "pop": 45332,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 99,
+        "label": "sheriff district positions incl. admin, not City payroll",
+        "year": "Undated sheriff district page",
+        "src": "https://www.sheriff.org/oakland-park/"
+      },
+      {
+        "count": 100,
+        "label": "Broward Sheriff district budgeted police FTE (89 sworn, 11 non-sworn), not city payroll",
+        "year": "FY2026 BSO adopted",
+        "src": "https://www.sheriff.org/media/n3sjxvqg/fy-2025-26-adopted-book.pdf#page=151"
+      }
+    ],
+    "fire": [
+      {
+        "count": 69,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 3,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "Broward Sheriff provides policing for the city; sheriff positions are not city employees.",
+    "fireAgency": "Oakland Park Fire Rescue",
+    "src": "https://www.sheriff.org/oakland-park/",
+    "fireNerisId": "FD12011003"
+  },
+  {
+    "city": "Ocala",
+    "pop": 71753,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 331,
+        "label": "total full-time employees: 202 sworn, 129 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 206,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 144,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Ocala Fire Rescue",
+    "fireNerisId": "FD12083708"
+  },
+  {
+    "city": "Ocoee",
+    "pop": 51932,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 121,
+        "label": "total full-time employees: 95 sworn, 26 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 95,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 71,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 7,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "part-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Ocoee Fire Department Station 25",
+    "fireNerisId": "FD12095001"
+  },
+  {
+    "city": "Ormond Beach",
+    "pop": 44692,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 91,
+        "label": "total full-time employees: 67 sworn, 24 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 70,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 46,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Ormond Beach Fire Department",
+    "fireNerisId": "FD12127373"
+  },
+  {
+    "city": "Oviedo",
+    "pop": 41317,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 78,
+        "label": "total full-time employees: 70 sworn, 8 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 68,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 55,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Oviedo Fire Rescue",
+    "fireNerisId": "FD12117082"
+  },
+  {
+    "city": "Panama City",
+    "pop": 37806,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 146,
+        "label": "total full-time employees: 99 sworn, 47 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 103,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 149,
+        "label": "total budgeted department positions",
+        "year": "FY2027",
+        "src": "https://www.panamacity.gov/Archive/ViewFile/Item/1581#page=137"
+      },
+      {
+        "count": 102,
+        "label": "funded full-time sworn positions (job-title subtotal)",
+        "year": "FY2027",
+        "src": "https://www.panamacity.gov/Archive/ViewFile/Item/1581#page=137"
+      }
+    ],
+    "fire": [
+      {
+        "count": 78,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 4,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 83,
+        "label": "total budgeted department positions",
+        "year": "FY2027",
+        "src": "https://www.panamacity.gov/Archive/ViewFile/Item/1581#page=138"
+      },
+      {
+        "count": 72,
+        "label": "budgeted core fire-operations positions (job-title subtotal)",
+        "year": "FY2027",
+        "src": "https://www.panamacity.gov/Archive/ViewFile/Item/1581#page=138"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Panama City Fire Department",
+    "fireNerisId": "FD12005205"
+  },
+  {
+    "city": "Panama City Beach",
+    "pop": 20375,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 103,
+        "label": "total full-time employees: 82 sworn, 21 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 83,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 115,
+        "label": "department staffing snapshot (87 sworn, 28 non-sworn)",
+        "year": "2025 city presentation",
+        "src": "https://d3n9y02raazwpg.cloudfront.net/pcbgov/078a6bc8-7f54-11f0-a766-005056a89546-b95fcb69-f19b-4652-8495-9f0a506dc971-1758126679.pdf#page=16"
+      }
+    ],
+    "fire": [
+      {
+        "count": 62,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 4,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 55,
+        "label": "fire line staff, excludes other divisions",
+        "year": "Undated city fire page",
+        "src": "https://www.pcbfl.gov/288/Message-From-the-Chief"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Panama City Beach Fire Department",
+    "fireNerisId": "FD12005960"
+  },
+  {
+    "city": "Parker",
+    "pop": 4832,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 18,
+        "label": "total full-time employees: 9 sworn, 9 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 6,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 4,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 16,
+        "label": "volunteer firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Parker Fire Department",
+    "fireNerisId": "FD12005400"
+  },
+  {
+    "city": "Parkland",
+    "pop": 39186,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 55,
+        "label": "Broward Sheriff district budgeted police FTE (50 sworn, 5 non-sworn), not city payroll",
+        "year": "FY2026 BSO adopted",
+        "src": "https://www.sheriff.org/media/n3sjxvqg/fy-2025-26-adopted-book.pdf#page=151"
+      }
+    ],
+    "fire": [
+      {
+        "count": 200,
+        "label": "shared Coral Springs–Parkland provider full-time career firefighters, not Parkland-only",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "Broward Sheriff provides police and the Coral Springs–Parkland department provides fire. Neither agency-wide count is assigned to Parkland.",
+    "src": "https://www.cityofparkland.org/159/Additional-Responsibilities"
+  },
+  {
+    "city": "Pensacola",
+    "pop": 53817,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 202,
+        "label": "total full-time employees: 156 sworn, 46 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 174,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 221,
+        "label": "approximate department snapshot (147 sworn, 74 non-sworn)",
+        "year": "2025 city report",
+        "src": "https://www.cityofpensacola.com/ArchiveCenter/ViewFile/Item/1663#page=13"
+      },
+      {
+        "count": 207,
+        "label": "full-time budgeted positions; not filled headcount",
+        "year": "FY2025 ACFR",
+        "src": "https://flauditor.gov/pages/mun_efile%20rpts/2025%20pensacola.pdf#page=238"
+      }
+    ],
+    "fire": [
+      {
+        "count": 128,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 3,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 126,
+        "label": "total budgeted fire department positions",
+        "year": "2025 city report",
+        "src": "https://www.cityofpensacola.com/ArchiveCenter/ViewFile/Item/1663#page=13"
+      },
+      {
+        "count": 123,
+        "label": "full-time budgeted positions; not filled headcount",
+        "year": "FY2025 ACFR",
+        "src": "https://flauditor.gov/pages/mun_efile%20rpts/2025%20pensacola.pdf#page=238"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Pensacola Fire Department",
+    "fireNerisId": "FD12033180"
+  },
+  {
+    "city": "Plant City",
+    "pop": 44118,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 102,
+        "label": "total full-time employees: 78 sworn, 24 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 74,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 62,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Plant City Fire Rescue",
+    "fireNerisId": "FD12057845"
+  },
+  {
+    "city": "Port Orange",
+    "pop": 66395,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 120,
+        "label": "total full-time employees: 91 sworn, 29 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 91,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 69,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Port Orange Fire & Rescue",
+    "fireNerisId": "FD12127275"
+  },
+  {
+    "city": "Punta Gorda",
+    "pop": 20383,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 47,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 65,
+        "label": "total full-time employees: 47 sworn, 18 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      }
+    ],
+    "fire": [
+      {
+        "count": 32,
+        "label": "career firefighters (USFA registry)",
+        "year": "June 2026 registry edition; entry may be older",
+        "src": "https://apps.usfa.fema.gov/registry/api/download/national"
+      },
+      {
+        "count": 5,
+        "label": "volunteer firefighters (USFA registry)",
+        "year": "June 2026 registry edition; entry may be older",
+        "src": "https://apps.usfa.fema.gov/registry/api/download/national"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "City of Punta Gorda Fire Department"
+  },
+  {
+    "city": "Riviera Beach",
+    "pop": 39357,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 156,
+        "label": "total full-time employees: 108 sworn, 48 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 105,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 84,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 3,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Riviera Beach Fire Rescue",
+    "fireNerisId": "FD12099841"
+  },
+  {
+    "city": "Rockledge",
+    "pop": 31343,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 67,
+        "label": "total full-time employees: 51 sworn, 16 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 57,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 41,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Rockledge Fire & Emergency Services",
+    "fireNerisId": "FD12009107"
+  },
+  {
+    "city": "Springfield",
+    "pop": 8551,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 27,
+        "label": "total full-time employees: 23 sworn, 4 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 31,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 17,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 10,
+        "label": "part-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 17,
+        "label": "full-time fire department employees",
+        "year": "Undated city fire page",
+        "src": "https://www.springfieldfl.net/fire/page/about-us"
+      },
+      {
+        "count": 10,
+        "label": "part-time fire department employees",
+        "year": "Undated city fire page",
+        "src": "https://www.springfieldfl.net/fire/page/about-us"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Springfield Fire Department",
+    "fireNerisId": "FD12005046"
+  },
+  {
+    "city": "St. Cloud",
+    "pop": 74960,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 167,
+        "label": "total full-time employees: 117 sworn, 50 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 119,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 196,
+        "label": "funded police FTE (121.5 sworn and 74.5 civilian)",
+        "year": "FY2025 ACFR",
+        "src": "https://www.stcloudfl.gov/DocumentCenter/View/37778/19801ACFR25-Final-Reissue-City-of-St-Cloud--PDF#page=159"
+      }
+    ],
+    "fire": [
+      {
+        "count": 97,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 11,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 106,
+        "label": "funded fire/EMS FTE (76 fire control, 3 inspection, 27 emergency services)",
+        "year": "FY2025 ACFR",
+        "src": "https://www.stcloudfl.gov/DocumentCenter/View/37778/19801ACFR25-Final-Reissue-City-of-St-Cloud--PDF#page=159"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Saint Cloud Fire Rescue Department",
+    "fireNerisId": "FD12097826"
+  },
+  {
+    "city": "Tarpon Springs",
+    "pop": 25602,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 67,
+        "label": "total full-time employees: 53 sworn, 14 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 51,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 46,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 3,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Tarpon Springs Fire Rescue",
+    "fireNerisId": "FD12103476"
+  },
+  {
+    "city": "Titusville",
+    "pop": 49800,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 134,
+        "label": "total full-time employees: 90 sworn, 44 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 95,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 75,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 9,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "volunteer civilian support (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Titusville Fire Department",
+    "fireNerisId": "FD12009342"
+  },
+  {
+    "city": "Venice",
+    "pop": 30477,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 52,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      },
+      {
+        "count": 77,
+        "label": "reported police employees: 55 sworn and 22 civilian; separately lists one contractor",
+        "year": "Undated city department page",
+        "src": "https://www.venicegov.com/government/police"
+      }
+    ],
+    "fire": [
+      {
+        "count": 81,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 7,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time EMS-only personnel (NERIS; separate)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Venice Fire Department",
+    "fireNerisId": "FD12115381"
+  },
+  {
+    "city": "Winter Haven",
+    "pop": 62313,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 111,
+        "label": "total full-time employees: 88 sworn, 23 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 107,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 68,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Winter Haven Fire Department",
+    "fireNerisId": "FD12105340"
+  },
+  {
+    "city": "Winter Park",
+    "pop": 30444,
+    "basis": "Each count has its own source and staffing basis",
+    "police": [
+      {
+        "count": 117,
+        "label": "total full-time employees: 85 sworn, 32 civilian (FBI Table 78)",
+        "year": "Oct. 31, 2025",
+        "src": "https://cde.ucr.cjis.gov/LATEST/webapp/#/pages/downloads"
+      },
+      {
+        "count": 86,
+        "label": "full-time sworn officers (Florida FDLE)",
+        "year": "2025",
+        "src": "https://external.fdle.state.fl.us/getContentAsset/4197efd1-2a4b-4000-b1ac-e3b43ddc2bda/73aabf56-e6e5-4330-95a3-5f2a270a1d2b/PD-Ratios-2025.xlsx?language=en"
+      }
+    ],
+    "fire": [
+      {
+        "count": 79,
+        "label": "full-time career firefighters (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 7,
+        "label": "full-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 2,
+        "label": "part-time fire-service civilians (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      },
+      {
+        "count": 1,
+        "label": "volunteer civilian support (NERIS)",
+        "year": "Dec. 2026 NERIS export",
+        "src": "https://www.arcgis.com/home/item.html?id=0ac459746be44023a1b33ba00bb5f628"
+      }
+    ],
+    "notes": "",
+    "fireAgency": "Winter Park Fire Department",
+    "fireNerisId": "FD12095735"
+  }
+]
