@@ -1,0 +1,22 @@
+/* Isolated shell: typography, spacing and link order are shared by all PennyPing pages. */
+body>#pp-site-header{box-sizing:border-box;position:relative;inset:auto;z-index:auto;margin:0;padding:0;border:0;box-shadow:none;background:#f0f4ee;color:#29342f;font:400 16px/1.4 "Avenir Next",Avenir,"Segoe UI",sans-serif}
+#pp-site-header .pp-header-row{box-sizing:border-box;width:min(1120px,calc(100% - 64px));min-height:96px;margin-inline:auto;padding:0;display:flex;align-items:center;justify-content:space-between;gap:24px}
+#pp-site-header .pp-home{flex:none;display:inline-flex;align-items:center;min-height:44px}
+#pp-site-header .pp-home img{display:block;width:174px;max-width:100%;height:auto;aspect-ratio:3;margin:0}
+#pp-site-header nav{position:static;inset:auto;display:flex;flex-wrap:wrap;justify-content:flex-end;gap:0 28px;margin:0;padding:0;border:0;background:transparent;box-shadow:none}
+#pp-site-header nav a{box-sizing:border-box;display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;background:none;color:#29342f;font:inherit;font-size:15px;text-align:start;text-decoration:none;white-space:normal}
+#pp-site-header nav a:hover{text-decoration:underline}
+#pp-site-header a:focus-visible,.pp-skip:focus-visible{outline:3px solid #a45105;outline-offset:3px}
+body>.pp-skip{position:fixed;z-index:2147483647;top:8px;left:8px;padding:10px 14px;background:#fff;color:#173d34;transform:translateY(-200%)}
+body>.pp-skip:focus{transform:none}
+.pp-page-links{display:flex;flex-wrap:wrap;align-items:center;gap:0 16px;width:min(1120px,calc(100% - 64px));margin:0 auto;color:#29342f;font:400 14px/1.4 "Avenir Next",Avenir,"Segoe UI",sans-serif}
+.pp-page-links a{display:inline-flex;align-items:center;min-height:44px;color:#234f3a}
+.pp-page-links .review-label{padding:8px 0}
+@media(max-width:880px){
+#pp-site-header .pp-header-row{width:calc(100% - 40px);padding:14px 0;align-items:flex-start;flex-direction:column;gap:4px}
+#pp-site-header .pp-home img{width:155px}
+#pp-site-header nav{justify-content:flex-start;width:100%;gap:0 20px}
+#pp-site-header nav a{font-size:14px}
+.pp-page-links{width:calc(100% - 40px)}
+}
+@media print{body>#pp-site-header,body>.pp-skip,.pp-page-links{display:none}}
